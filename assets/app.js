@@ -1,4 +1,4 @@
-/* Letralia TOP50 Babelia · versión 0.2 (beta). Todo se pinta desde datos/top50.js (window.TOP50). */
+/* Letralia TOP50 Babelia · versión 0.3 (beta). Todo se pinta desde datos/top50.js (window.TOP50). */
 (function () {
   "use strict";
   var D = window.TOP50, R = D.resumen, L = D.libros, C = R.comparacion;
@@ -6,7 +6,7 @@
   var main = document.getElementById("main");
   /* En la versión pública, datos/publicacion.js define TOP50_PUB (dirección, DOI y citas) y los datos no llevan los titulares
      de Google Noticias, solo los recuentos por medio. */
-  var PUB = window.TOP50_PUB || null, VER = "Versión 0.2 (beta)";
+  var PUB = window.TOP50_PUB || null, VER = "Versión 0.3 (beta)";
 
   /* ---------- utilidades ---------- */
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -424,7 +424,7 @@
         return '<tr><td class="fu"><b>' + (f.url ? enlace(f.url, esc(f.fuente)) : esc(f.fuente)) + "</b><small>" + esc(f.que) + "</small></td><td>" + esc(f.enlace) + "</td><td>" + esc(f.resultado) + (f.nota ? "<small>" + esc(f.nota) + "</small>" : "") + '</td><td><span class="conf ' + f.conf + '">' + CONF[f.conf] + '</span></td><td class="fe">' + (f.fecha ? fecha(f.fecha) : "") + "</td></tr>";
       }).join("") + "</tbody></table>";
 
-    h += '<h2 id="citar">Citar</h2><p class="cita">«' + esc(b.titulo) + "», de " + esc(b.autor) + ". En <i>Letralia TOP50 Babelia</i> (versión 0.2). Proyecto LETRAL-IA, Universidad de Granada. Datos del " + fecha(R.fecha_datos) + "." + (PUB ? " " + (PUB.doiWeb ? "https://doi.org/" + PUB.doiWeb : PUB.web + "libro.html?pos=" + b.pos) : "") + "</p>";
+    h += '<h2 id="citar">Citar</h2><p class="cita">«' + esc(b.titulo) + "», de " + esc(b.autor) + ". En <i>Letralia TOP50 Babelia</i> (versión 0.3). Proyecto LETRAL-IA, Universidad de Granada. Datos del " + fecha(R.fecha_datos) + "." + (PUB ? " " + (PUB.doiWeb ? "https://doi.org/" + PUB.doiWeb : PUB.web + "libro.html?pos=" + b.pos) : "") + "</p>";
     var ant = L.filter(function (x) { return x.pos === pos - 1; })[0], sig = L.filter(function (x) { return x.pos === pos + 1; })[0];
     h += '<nav class="nav-fichas" aria-label="Otras fichas">' + (ant ? '<a href="libro.html?pos=' + ant.pos + '"><small>← n.º ' + ant.pos + "</small>" + esc(ant.titulo) + "</a>" : "<span></span>") + (sig ? '<a href="libro.html?pos=' + sig.pos + '" style="text-align:right"><small>n.º ' + sig.pos + " →</small>" + esc(sig.titulo) + "</a>" : "<span></span>") + "</nav>";
     main.innerHTML = h;
