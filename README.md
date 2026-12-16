@@ -47,7 +47,7 @@ Cada medida se divide por el máximo de los 50. A los recuentos se les suma 1 y 
 ## Límites / Limitations
 
 - La lista se leyó del gráfico publicado (dos lecturas por separado, hechas con IA); el artículo de El País no se consultó.
-- Goodreads bloqueó la consulta automática y no se forzó: solo hay dato de 7 libros.
+- No hay medida de lectura social: Goodreads bloqueó la consulta automática, no se forzó y sus datos no se usan.
 - Las bibliotecas públicas son nueve redes autonómicas, no toda España: las cifras son un mínimo.
 - Las reseñas, otras listas y premios son una muestra parcial localizada con IA; el juicio y el resumen los redactó la IA y no los han validado personas.
 - De Google Noticias se publican recuentos, no los titulares: las condiciones de su canal no permiten republicarlos.
