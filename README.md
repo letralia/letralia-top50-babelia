@@ -2,15 +2,14 @@
 
 **Los 50 mejores libros de 2026 según Babelia, medidos uno a uno** · *Babelia's 50 best books of 2026, measured one by one*
 
-Versión 0.2 (beta) · datos del 13 de diciembre de 2026
+Versión 0.3 (beta) · datos del 13 de diciembre de 2026
 
 Sitio estático que mide la atención que recibió cada uno de los 50 libros de la lista de Babelia (El País, 12-12-2026) en librerías, listas de ventas, prensa y bibliotecas, construye un índice sintético (ICQ²A) y lo compara con el orden de los críticos. La correlación de rangos entre los dos órdenes es ρ = 0,65.
 
 *A static site measuring the attention each of the 50 books on Babelia's list received from bookshops, bestseller lists, the press and libraries, with a composite index (ICQ²A) compared against the critics' ranking.*
 
 - **Web**: https://letralia.github.io/letralia-top50-babelia/
-- **DOI de la web / Website DOI**: https://doi.org/10.5281/zenodo.25281444
-- **Datos / Data**: https://doi.org/10.5281/zenodo.25280529
+- **Datos / Data**: https://doi.org/10.5281/zenodo.25286512
 - **Proyecto / Project**: LETRAL-IA, [letralia.eu](https://letralia.eu) · [Letralia TOP10](https://letralia.github.io/letralia-top10/es/index.html)
 
 > Investigación independiente del proyecto LETRAL-IA. No está vinculada a El País ni a Babelia ni cuenta con su aval; la lista de Babelia se cita como objeto de estudio y sus derechos son de sus titulares.
@@ -60,7 +59,7 @@ Cada medida se divide por el máximo de los 50. A los recuentos se les suma 1 y 
 
 ## Cómo citar / How to cite
 
-Torres-Salinas, D. y Gallego Cuiñas, A. (2026). Letralia TOP50 Babelia: los 50 mejores libros de 2026 según Babelia, medidos con indicadores cultumétricos [plataforma web], versión 0.2. Proyecto LETRAL-IA, Universidad de Granada. Zenodo. https://doi.org/10.5281/zenodo.25281444
+Torres-Salinas, D. y Gallego Cuiñas, A. (2026). Letralia TOP50 Babelia: los 50 mejores libros de 2026 según Babelia, medidos con indicadores cultumétricos [plataforma web], versión 0.3. Proyecto LETRAL-IA, Universidad de Granada. https://letralia.github.io/letralia-top50-babelia/
 
 ## Uso de inteligencia artificial / Use of AI
 

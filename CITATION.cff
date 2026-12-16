@@ -2,10 +2,9 @@ cff-version: 1.2.0
 message: "Si usas Letralia TOP50 Babelia, cítalo así. / Please cite as below."
 type: software
 title: "Letralia TOP50 Babelia: los 50 mejores libros de 2026 según Babelia, medidos con indicadores cultumétricos"
-version: "0.2"
+version: "0.3"
 date-released: 2026-12-16
 license: CC-BY-NC-ND-4.0
-doi: "10.5281/zenodo.25281444"
 url: "https://letralia.github.io/letralia-top50-babelia/"
 repository-code: "https://github.com/letralia/letralia-top50-babelia"
 authors:
@@ -19,5 +18,5 @@ authors:
     orcid: "https://orcid.org/0000-0002-7270-1135"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25280529"
+    value: "10.5281/zenodo.25286512"
     description: "Datos en Zenodo / Data in Zenodo"
