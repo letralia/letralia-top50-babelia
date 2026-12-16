@@ -72,7 +72,6 @@ DICC = {
         "rebiun_centros": "Centros universitarios y de investigación (REBIUN) con ejemplar.",
         "wikipedia_autor_vistas_es_2026": "Vistas del artículo del autor en Wikipedia en español, enero-noviembre de 2026.",
         "wikipedia_autor_vistas_todas_lenguas_2026": "Vistas del artículo del autor en todas las lenguas, enero-noviembre de 2026.",
-        "gd_valoraciones": "Valoraciones en Goodreads (GD) de la obra; solo 7 libros.",
         "ventas_mejor_puesto": "Mejor puesto en las listas de El Cultural.", "top100_librerias_puesto": "Puesto en los 100 más vendidos de Todostuslibros (semana del 30-11 al 07-12-2026).",
         "prensa_piezas_total_titular": "Todas las piezas con el libro o el autor en el titular, incluidas El País y las posteriores a la lista.",
         "prensa_piezas_el_pais": "De ellas, las de El País.", "resenas_localizadas": "Piezas localizadas por la búsqueda asistida (muestra parcial).",
@@ -80,7 +79,7 @@ DICC = {
         "otras_listas": "Apariciones localizadas en otras listas.", "premios_obra": "Premios de la obra localizados.",
         "en_cabeza": "Medidas del índice en las que está entre los diez primeros (lib, pre, bib, ven, ref, tpr), separadas por «|».",
         "autor_en_letralia_top10": "1 si el autor tiene perfil en Letralia TOP10.",
-        "fuentes_con_dato": "Fuentes (de 15) con dato.", "fuentes_confianza_alta": "Fuentes con confianza alta.",
+        "fuentes_con_dato": "Fuentes (de 14) con dato.", "fuentes_confianza_alta": "Fuentes con confianza alta.",
     }),
     "ediciones.csv": ("Ediciones identificadas en Todostuslibros; principal = 1 es la que se mide.", {
         "principal": "1 si es la edición usada en los indicadores.", "titulo_edicion": "Título de la edición en el catálogo.",
@@ -247,7 +246,7 @@ Cada medida se divide por el máximo de los 50. A los recuentos se les suma 1 y 
 LIMITES = """## Límites / Limitations
 
 - La lista se leyó del gráfico publicado (dos lecturas por separado, hechas con IA); el artículo de El País no se consultó.
-- Goodreads bloqueó la consulta automática y no se forzó: solo hay dato de 7 libros.
+- No hay medida de lectura social: Goodreads bloqueó la consulta automática, no se forzó y sus datos no se usan.
 - Las bibliotecas públicas son nueve redes autonómicas, no toda España: las cifras son un mínimo.
 - Las reseñas, otras listas y premios son una muestra parcial localizada con IA; el juicio y el resumen los redactó la IA y no los han validado personas.
 - De Google Noticias se publican recuentos, no los titulares: las condiciones de su canal no permiten republicarlos.
@@ -354,7 +353,7 @@ Puedes copiarlo y redistribuirlo en cualquier medio o formato, tal como está, c
 Proyecto de investigación sin ánimo de lucro y sin ninguna intención comercial.
 
 No cubre los contenidos de terceros que se citan o de los que proceden las cifras (la lista de Babelia, los catálogos de
-librerías y bibliotecas, las listas de ventas, los titulares de las reseñas citadas, Goodreads, Wikipedia y Wikidata), ni
+librerías y bibliotecas, las listas de ventas, los titulares de las reseñas citadas, Wikipedia y Wikidata), ni
 los logotipos, que pertenecen a sus titulares.
 
 Resumen de la licencia: https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es

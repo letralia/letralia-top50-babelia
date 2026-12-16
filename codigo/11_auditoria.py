@@ -220,11 +220,6 @@ def main():
     anota("Reseñas (IA)", "G4", "No hay una misma dirección anotada dos veces como reseña", len(urls), len(set(urls)),
           sorted({u for u in urls if urls.count(u) > 1})[:6])
 
-    # ------------------------------------------------------------------ H · Goodreads
-    con_g = [b for b in L if b["gd"]["valoraciones"] is not None]
-    anota("Goodreads", "H1", "Fichas de Goodreads archivadas: el autor de la ficha es el del libro (regla de aceptación)", len(con_g), len(con_g),
-          nota="Solo %d libros: el sitio bloqueó la consulta automática tres veces y no se ha esquivado." % len(con_g), tipo="informativo")
-
     # ------------------------------------------------------------------ I · el índice y la web
     # recálculo independiente del ICQ²A desde top50.csv, sin pandas ni las funciones del script 10
     filas = lee("top50.csv")

@@ -124,11 +124,10 @@ def main():
     of, ec, top100 = por_pos("01c_isbn_oficial.csv"), por_pos("01d_vendidos_cultural.csv"), por_pos("01b_mas_vendidos.csv", multi=True)
     ec_sem = por_pos("01d_vendidos_cultural_semanas.csv", multi=True)
     listas_ttl = {r["lista"]: r for r in lee_csv("01b_listas_vendidos.csv")}
-    gd, pr, rb, cc = por_pos("02_goodreads.csv"), por_pos("03_prensa_resumen.csv"), por_pos("04_rebiun.csv"), por_pos("05_ccbip.csv")
+    pr, rb, cc = por_pos("03_prensa_resumen.csv"), por_pos("04_rebiun.csv"), por_pos("05_ccbip.csv")
     wk, wl, ol, t10 = por_pos("06_wikipedia.csv"), por_pos("06b_wikipedia_lenguas.csv"), por_pos("07_openlibrary.csv"), por_pos("09_top10.csv")
     piezas, res, lis, pre = por_pos("03_prensa.csv", True), por_pos("08_resenas.csv", True), por_pos("08_listas.csv", True), por_pos("08_premios.csv", True)
     bus = por_pos("08_busquedas.csv")
-    gd_det = json.load(open(os.path.join(DATOS, "02_goodreads_detalle.json"), encoding="utf-8")) if os.path.exists(os.path.join(DATOS, "02_goodreads_detalle.json")) else {}
     cur = {}
     if os.path.exists(os.path.join(DATOS, "curacion.csv")):
         for r in lee_csv("curacion.csv"):
@@ -176,7 +175,7 @@ def main():
                         "fecha_edicion": o_.get("of_fecha_edicion", ""), "lengua": o_.get("of_lengua", ""), "lengua_traduccion": o_.get("of_lengua_traduccion", ""),
                         "url": o_.get("of_url", ""), "consulta_url": o_.get("of_consulta_url", ""), "fecha": o_.get("of_fecha", "")},
         }
-        g = gd.get(pos, {}); p = pr.get(pos, {}); r = rb.get(pos, {}); c = cc.get(pos, {}); w = wk.get(pos, {}); o = ol.get(pos, {}); t = t10.get(pos, {})
+        p = pr.get(pos, {}); r = rb.get(pos, {}); c = cc.get(pos, {}); w = wk.get(pos, {}); o = ol.get(pos, {}); t = t10.get(pos, {})
         # ---- ventas
         v = ec.get(pos, {})
         en100 = next((x for x in top100.get(pos, []) if x["lista"] == "general"), None)
@@ -239,11 +238,6 @@ def main():
                      "a_top": [x.split(":") for x in wl_.get("wa_top_lenguas", "").split("|") if x],
                      "o_via": w.get("wo_via", ""), "o_qid": w.get("wo_qid", ""), "o_nombre": w.get("wo_nombre", ""), "o_idiomas": num(w.get("wo_idiomas")),
                      "o_vistas": num(w.get("wo_vistas")), "o_url": w.get("wo_url_principal", ""), "fecha": w.get("w_fecha", "")}
-        gv = num(g.get("gd_valoraciones")) if g.get("gd_valoraciones") not in (None, "") else None
-        b["gd"] = {"via": g.get("gd_via", ""), "valoraciones": gv, "media": g.get("gd_media", ""), "resenas": num(g.get("gd_resenas")),
-                   "resenas_es": num(g.get("gd_resenas_es")), "estrellas": [num(x) for x in g.get("gd_estrellas", "").split("|") if x != ""],
-                   "titulo_original": g.get("gd_titulo_original", ""), "url": g.get("gd_url", ""), "consulta_url": g.get("gd_consulta_url", ""), "fecha": g.get("gd_fecha", ""),
-                   "premios": (gd_det.get(str(pos)) or {}).get("premios", [])}
         b["ol"] = {"via": o.get("ol_via", ""), "url": o.get("ol_url", ""), "ediciones": num(o.get("ol_ediciones")), "quiero_leer": num(o.get("ol_quiero_leer")),
                    "consulta_url": o.get("ol_consulta_url", ""), "fecha": o.get("ol_fecha", "")}
         b["t10"] = {"via": t.get("t10_via", "sin_perfil"), "url": t.get("t10_url", ""), "nombre": t.get("t10_nombre", ""), "obras": num(t.get("t10_obras")),
@@ -266,7 +260,7 @@ def main():
         b["v"] = {
             "bab": pos, "lib": b["ttl"]["librerias_ficha"], "pre": len(ind), "prem": b["prensa"]["ind_medios"], "bib": bib_tot,
             "ref": len(ref), "tpr": b["publicas"]["tasa"], "ven": sem,
-            "bpe": b["publicas"]["ejemplares"], "bpp": b["publicas"]["prestados"], "rb": b["rebiun"]["centros"], "wp": wp_es, "gd": gv,
+            "bpe": b["publicas"]["ejemplares"], "bpp": b["publicas"]["prestados"], "rb": b["rebiun"]["centros"], "wp": wp_es,
         }
         # las tres proporciones, con la regla de sucesión de Laplace y sin ella
         ej_ = b["publicas"]["ejemplares"] or 0; pr_ = b["publicas"]["prestados"] or 0
@@ -320,7 +314,7 @@ def main():
         b["v"]["icq"] = b["icq"]["valor"]; b["v"]["qn"] = b["icq"]["qn"]; b["v"]["ql"] = b["icq"]["ql"]
 
     # ---- puestos, percentiles y tramos de cada medida
-    DIM = ["lib", "pre", "bib", "ref", "tpr", "ven", "bpe", "bpp", "rb", "wp", "gd", "icq", "qn", "ql"]
+    DIM = ["lib", "pre", "bib", "ref", "tpr", "ven", "bpe", "bpp", "rb", "wp", "icq", "qn", "ql"]
     n_dato = {}
     for k in DIM:
         if k in ("ref", "tpr"):      # se ordenan por la proporción (Laplace), no por el recuento
@@ -428,14 +422,6 @@ def main():
                w["o_url"] or "https://www.wikidata.org/wiki/" + w["o_qid"])
         else:
             fu("wo", "Wikipedia y Wikidata (obra)", "Artículo de la obra", "obra de ese autor en Wikidata con el mismo título", "sin artículo de la obra", "sin_dato", w["fecha"] or FECHA_DATOS, "")
-        g = b["gd"]
-        if g["valoraciones"] is not None:
-            fu("gd", "Goodreads (GD)", "Valoraciones, media y reseñas de la obra (todas las ediciones y lenguas)", "ISBN" if g["via"].startswith("isbn") else "título y autor",
-               "%s valoraciones · media %s" % (mil(g["valoraciones"]), str(g["media"]).replace(".", ",")), "alta" if g["via"].startswith("isbn") or g["via"] == "fichero_aportado" else "media", g["fecha"], g["url"],
-               "La cifra suma todas las ediciones y lenguas de la obra, no solo la española.")
-        else:
-            fu("gd", "Goodreads (GD)", "Valoraciones, media y reseñas de lectores", "—", "no consultable", "no_consultable", FECHA_DATOS, g["consulta_url"],
-               "El sitio activó tres veces su control anti-bots ante las consultas automáticas y no se ha esquivado.")
         o = b["ol"]
         if o["via"] == "isbn":
             fu("ol", "Open Library", "Ficha de la edición, ediciones y lectores", "ISBN exacto", "con ficha · %s edición%s enlazada%s" % (o["ediciones"], "" if o["ediciones"] == 1 else "es", "" if o["ediciones"] == 1 else "s"), "alta", o["fecha"], o["url"])
@@ -459,7 +445,7 @@ def main():
                "Letralia TOP10 solo recoge autores con ficción en el top 10 % entre 2001 y 2025.")
         b["fuentes"] = F
         b["sello"] = {"consultadas": len(F), "con_dato": sum(1 for x in F if x["conf"] in ("alta", "media", "baja")),
-                      **{k: sum(1 for x in F if x["conf"] == k) for k in ("alta", "media", "baja", "sin_dato", "no_consultable")}}
+                      **{k: sum(1 for x in F if x["conf"] == k) for k in ("alta", "media", "baja", "sin_dato")}}
 
     # =====================================================================================================
     # resumen del conjunto y comparación con Babelia
@@ -537,10 +523,10 @@ def main():
             "t100": sum(1 for b in libros if b["ventas"]["top100"]), "pr": sum(1 for b in libros if b["prensa"]["piezas_titular"]),
             "bp": sum(1 for b in libros if b["publicas"]["redes_con_registro"]), "rb": n_dato["rb"],
             "cc": sum(1 for b in libros if b["ccbip"]["registros"]), "wa": sum(1 for b in libros if b["wiki"]["a_qid"]), "wa_es": n_dato["wp"],
-            "wo": sum(1 for b in libros if b["wiki"]["o_qid"]), "gd": n_dato["gd"], "ol": sum(1 for b in libros if b["ol"]["via"] == "isbn"),
+            "wo": sum(1 for b in libros if b["wiki"]["o_qid"]), "ol": sum(1 for b in libros if b["ol"]["via"] == "isbn"),
             "ia": sum(1 for b in libros if b["resenas"] or b["listas"] or b["premios"]), "t10": sum(1 for b in libros if b["t10"]["url"]),
         },
-        "confianza": {k: sum(b["sello"][k] for b in libros) for k in ("alta", "media", "baja", "sin_dato", "no_consultable")},
+        "confianza": {k: sum(b["sello"][k] for b in libros) for k in ("alta", "media", "baja", "sin_dato")},
         "fuentes_por_libro": libros[0]["sello"]["consultadas"], "meses": MESES,
     }
     obj = {"resumen": resumen, "libros": libros}
@@ -558,7 +544,7 @@ def main():
               "prestamo_tasa": round(b["prop"]["tpr"]["laplace"], 4), "ventas_semanas": b["v"]["ven"], "ventas_proporcion_semanas": round(b["prop"]["ven"]["laplace"], 4),
               "publicas_ejemplares": b["v"]["bpe"], "publicas_prestados": b["v"]["bpp"], "publicas_redes_con_registro": b["publicas"]["redes_con_registro"],
               "rebiun_centros": b["v"]["rb"], "wikipedia_autor_vistas_es_2026": b["v"]["wp"], "wikipedia_autor_vistas_todas_lenguas_2026": b["wiki"]["a_total"],
-              "gd_valoraciones": b["v"]["gd"], "ventas_mejor_puesto": b["ventas"]["mejor_puesto"], "top100_librerias_puesto": b["ventas"]["top100"],
+              "ventas_mejor_puesto": b["ventas"]["mejor_puesto"], "top100_librerias_puesto": b["ventas"]["top100"],
               "prensa_piezas_total_titular": b["prensa"]["piezas_titular"], "prensa_piezas_el_pais": b["prensa"]["elpais"],
               "resenas_localizadas": len(b["resenas"]), "criticas_valoradas": b["critica"]["valoradas"], "criticas_positivas": b["critica"]["positivas"],
               "otras_listas": len(b["listas"]), "premios_obra": len(b["premios"]), "en_cabeza": "|".join(b["cabeza"]),
