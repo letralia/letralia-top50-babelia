@@ -1,0 +1,127 @@
+fichero,columna,descripcion
+libros.csv,puesto_babelia,Puesto del libro en la lista de Babelia (1 a 50).
+libros.csv,titulo,"Título del libro, como figura en la lista."
+libros.csv,autor,Autor del libro.
+libros.csv,editorial,Editorial de la edición española.
+libros.csv,fecha_publicacion,Fecha de salida a librerías (Todostuslibros).
+libros.csv,isbn,ISBN-13 de la edición.
+libros.csv,traduccion,1 si la edición lleva traductor.
+libros.csv,lengua_original,"Lengua original, solo en traducciones (registro del ISBN, Todostuslibros o curación)."
+libros.csv,icq2a,"Índice sintético ICQ²A, de 0 a 100 (QN × QL)."
+libros.csv,icq2a_puesto,Puesto entre los 50 por el ICQ²A.
+libros.csv,qn,"Dimensión cuantitativa (volumen), de 0 a 100: media geométrica de librerías, prensa y bibliotecas, normalizadas por el máximo."
+libros.csv,ql,"Dimensión cualitativa (intensidad), de 0 a 100: media geométrica de ventas, prensa de referencia y tasa de préstamo, normalizadas por el máximo."
+libros.csv,diferencia_babelia_menos_icq2a,Puesto en Babelia menos puesto por el índice; positivo si los datos ponen el libro más arriba.
+libros.csv,clase,"coinciden (5 puestos o menos), datos_arriba o critica_arriba."
+libros.csv,puesto_minimo_variantes,Mejor puesto por datos al quitar una a una las seis medidas.
+libros.csv,puesto_maximo_variantes,Peor puesto por datos al quitar una a una las seis medidas.
+libros.csv,cuadrante,"A (QN y QL sobre la media), B (solo QN), C (solo QL), D (ninguna)."
+libros.csv,librerias,Librerías con el libro disponible según la ficha de Todostuslibros.
+libros.csv,prensa_piezas,"Piezas de Google Noticias con el libro o el autor en el titular, sin El País y hasta el 11-12-2026 (la medida del índice)."
+libros.csv,prensa_medios,Medios distintos de esas piezas.
+libros.csv,bibliotecas_con_el_libro,Bibliotecas públicas de ocho redes más centros de REBIUN con el libro.
+libros.csv,prensa_referencia_piezas,"De esas piezas, las publicadas en el panel de 11 medios de referencia."
+libros.csv,prensa_referencia_proporcion,"Proporción en medios de referencia, con la regla de Laplace: (k + 1) / (n + 2)."
+libros.csv,prestamo_tasa,"Ejemplares prestados sobre ejemplares en bibliotecas públicas, con la regla de Laplace."
+libros.csv,ventas_semanas,Semanas de 2026 en las listas de más vendidos de El Cultural.
+libros.csv,ventas_proporcion_semanas,"Semanas en lista sobre semanas publicado, con la regla de Laplace."
+libros.csv,publicas_ejemplares,Ejemplares en las redes de bibliotecas públicas con ejemplares legibles.
+libros.csv,publicas_prestados,"De esos ejemplares, los que estaban prestados el día de la consulta."
+libros.csv,publicas_redes_con_registro,Redes autonómicas (de 9) con registro del libro.
+libros.csv,rebiun_centros,Centros universitarios y de investigación (REBIUN) con ejemplar.
+libros.csv,wikipedia_autor_vistas_es_2026,"Vistas del artículo del autor en Wikipedia en español, enero-noviembre de 2026."
+libros.csv,wikipedia_autor_vistas_todas_lenguas_2026,"Vistas del artículo del autor en todas las lenguas, enero-noviembre de 2026."
+libros.csv,gd_valoraciones,Valoraciones en Goodreads (GD) de la obra; solo 7 libros.
+libros.csv,ventas_mejor_puesto,Mejor puesto en las listas de El Cultural.
+libros.csv,top100_librerias_puesto,Puesto en los 100 más vendidos de Todostuslibros (semana del 30-11 al 07-12-2026).
+libros.csv,prensa_piezas_total_titular,"Todas las piezas con el libro o el autor en el titular, incluidas El País y las posteriores a la lista."
+libros.csv,prensa_piezas_el_pais,"De ellas, las de El País."
+libros.csv,resenas_localizadas,Piezas localizadas por la búsqueda asistida (muestra parcial).
+libros.csv,criticas_valoradas,Reseñas con juicio asignado por la IA.
+libros.csv,criticas_positivas,Reseñas con juicio positivo asignado por la IA.
+libros.csv,otras_listas,Apariciones localizadas en otras listas.
+libros.csv,premios_obra,Premios de la obra localizados.
+libros.csv,en_cabeza,"Medidas del índice en las que está entre los diez primeros (lib, pre, bib, ven, ref, tpr), separadas por «|»."
+libros.csv,autor_en_letralia_top10,1 si el autor tiene perfil en Letralia TOP10.
+libros.csv,fuentes_con_dato,Fuentes (de 15) con dato.
+libros.csv,fuentes_confianza_alta,Fuentes con confianza alta.
+ediciones.csv,puesto_babelia,Puesto del libro en la lista de Babelia (1 a 50).
+ediciones.csv,titulo,"Título del libro, como figura en la lista."
+ediciones.csv,autor,Autor del libro.
+ediciones.csv,principal,1 si es la edición usada en los indicadores.
+ediciones.csv,isbn,ISBN-13 de la edición.
+ediciones.csv,titulo_edicion,Título de la edición en el catálogo.
+ediciones.csv,autor_edicion,Autor en el catálogo.
+ediciones.csv,editorial,Editorial según el catálogo.
+ediciones.csv,coleccion,Colección.
+ediciones.csv,fecha,Fecha (AAAA-MM-DD).
+ediciones.csv,traductor,Traductor o traductores.
+ediciones.csv,ilustracion,Ilustración.
+ediciones.csv,paginas,Páginas.
+ediciones.csv,encuadernacion,Formato.
+ediciones.csv,idioma,Lengua de la edición.
+ediciones.csv,pais,País de publicación.
+ediciones.csv,precio,Precio en euros.
+ediciones.csv,librerias_ficha,Librerías según la ficha del libro (la medida usada).
+ediciones.csv,librerias_listado,Librerías según los listados de búsqueda (cifra más baja).
+ediciones.csv,url,Dirección de la página de donde sale el dato.
+bibliotecas_publicas.csv,puesto_babelia,Puesto del libro en la lista de Babelia (1 a 50).
+bibliotecas_publicas.csv,titulo,"Título del libro, como figura en la lista."
+bibliotecas_publicas.csv,red,Código de la red.
+bibliotecas_publicas.csv,red_nombre,Comunidad autónoma.
+bibliotecas_publicas.csv,via,isbn (registro con el ISBN de la edición) o no_encontrado.
+bibliotecas_publicas.csv,registros,Registros con ese ISBN.
+bibliotecas_publicas.csv,ejemplares,Ejemplares (vacío si la red no deja leerlos).
+bibliotecas_publicas.csv,prestados,Ejemplares prestados el día de la consulta.
+bibliotecas_publicas.csv,bibliotecas,Bibliotecas distintas con ejemplar.
+bibliotecas_publicas.csv,fecha,Fecha (AAAA-MM-DD).
+ventas_semanas.csv,puesto_babelia,Puesto del libro en la lista de Babelia (1 a 50).
+ventas_semanas.csv,titulo,"Título del libro, como figura en la lista."
+ventas_semanas.csv,semana,Fecha de la lista.
+ventas_semanas.csv,categoria,Categoría de la lista.
+ventas_semanas.csv,puesto,Puesto esa semana.
+ventas_semanas.csv,semana_anterior,Puesto la semana anterior que publica la lista.
+ventas_semanas.csv,semanas_en_lista,Contador que publica la lista.
+ventas_semanas.csv,editorial_lista,Editorial según la lista.
+ventas_semanas.csv,url,Dirección de la página de donde sale el dato.
+ventas_semanas.csv,fecha_consulta,Fecha y hora de la consulta.
+prensa_medios.csv,puesto_babelia,Puesto del libro en la lista de Babelia (1 a 50).
+prensa_medios.csv,titulo,"Título del libro, como figura en la lista."
+prensa_medios.csv,medio,Medio de comunicación o institución.
+prensa_medios.csv,mes,AAAA-MM.
+prensa_medios.csv,piezas_titular,Piezas con el libro o el autor en el titular.
+prensa_medios.csv,piezas_indice,"De ellas, las que cuentan para el índice (sin El País y hasta el 11-12-2026)."
+prensa_medios.csv,panel_referencia,1 si el medio está en el panel de 11 medios de referencia.
+prensa_medios.csv,el_pais,1 si es El País.
+resenas.csv,puesto_babelia,Puesto del libro en la lista de Babelia (1 a 50).
+resenas.csv,titulo,"Título del libro, como figura en la lista."
+resenas.csv,medio,Medio de comunicación o institución.
+resenas.csv,tipo_medio,Tipo de medio.
+resenas.csv,tipo,"reseña, entrevista, reportaje, adelanto o noticia."
+resenas.csv,autor_resena,Firma de la pieza.
+resenas.csv,fecha,Fecha (AAAA-MM-DD).
+resenas.csv,titular,Titular de la pieza.
+resenas.csv,url,Dirección de la página de donde sale el dato.
+resenas.csv,ambito,es (prensa en español sobre la edición española) o internacional (sobre el original).
+resenas.csv,juicio_ia,"Juicio asignado por la IA: positiva, mixta, negativa, no_valorativa o sin_determinar."
+resenas.csv,resumen_ia,Resumen redactado por la IA; vacío si la página no se abrió.
+resenas.csv,verificacion,Cómo vio la pieza la búsqueda asistida por IA: pagina_leida (se abrió la página) o resultado_busqueda (solo el buscador).
+resenas.csv,estado_enlace,"Comprobación posterior del enlace: comprobado_titulo, comprobado_autor, sin_mencion o no_comprobable."
+otras_listas.csv,puesto_babelia,Puesto del libro en la lista de Babelia (1 a 50).
+otras_listas.csv,titulo,"Título del libro, como figura en la lista."
+otras_listas.csv,lista,Nombre de la lista.
+otras_listas.csv,medio,Medio de comunicación o institución.
+otras_listas.csv,puesto,"Puesto, si la lista es ordenada."
+otras_listas.csv,fecha,Fecha (AAAA-MM-DD).
+otras_listas.csv,url,Dirección de la página de donde sale el dato.
+otras_listas.csv,ambito,es (prensa en español sobre la edición española) o internacional (sobre el original).
+otras_listas.csv,verificacion,Cómo vio la pieza la búsqueda asistida por IA: pagina_leida (se abrió la página) o resultado_busqueda (solo el buscador).
+otras_listas.csv,estado_enlace,"Comprobación posterior del enlace: comprobado_titulo, comprobado_autor, sin_mencion o no_comprobable."
+premios.csv,puesto_babelia,Puesto del libro en la lista de Babelia (1 a 50).
+premios.csv,titulo,"Título del libro, como figura en la lista."
+premios.csv,premio,Premio.
+premios.csv,anio,Año.
+premios.csv,resultado,ganador o finalista.
+premios.csv,url,Dirección de la página de donde sale el dato.
+premios.csv,verificacion,Cómo vio la pieza la búsqueda asistida por IA: pagina_leida (se abrió la página) o resultado_busqueda (solo el buscador).
+premios.csv,estado_enlace,"Comprobación posterior del enlace: comprobado_titulo, comprobado_autor, sin_mencion o no_comprobable."

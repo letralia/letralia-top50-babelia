@@ -1,0 +1,451 @@
+puesto_babelia,titulo,red,red_nombre,via,registros,ejemplares,prestados,bibliotecas,fecha
+1,Koljós,BPAND,Andalucía,isbn,4,68,25,66,2026-12-13
+1,Koljós,BPARA,Aragón,isbn,1,24,7,23,2026-12-13
+1,Koljós,BPAST,Asturias,isbn,4,71,21,46,2026-12-13
+1,Koljós,BPCAN,Cantabria,isbn,1,24,11,24,2026-12-13
+1,Koljós,BPCLM,Castilla-La Mancha,isbn,2,,,,2026-12-13
+1,Koljós,BPCYL,Castilla y León,isbn,1,64,27,64,2026-12-13
+1,Koljós,BPCMA,Comunidad de Madrid,isbn,1,107,74,101,2026-12-13
+1,Koljós,BPGAL,Galicia,isbn,1,25,14,22,2026-12-13
+1,Koljós,BPNAV,Navarra,isbn,1,46,24,46,2026-12-13
+2,Cosamala,BPAND,Andalucía,isbn,3,84,55,80,2026-12-13
+2,Cosamala,BPARA,Aragón,isbn,1,53,28,41,2026-12-13
+2,Cosamala,BPAST,Asturias,isbn,3,23,16,22,2026-12-13
+2,Cosamala,BPCAN,Cantabria,isbn,1,9,6,9,2026-12-13
+2,Cosamala,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+2,Cosamala,BPCYL,Castilla y León,isbn,1,67,47,66,2026-12-13
+2,Cosamala,BPCMA,Comunidad de Madrid,isbn,1,68,57,53,2026-12-13
+2,Cosamala,BPGAL,Galicia,isbn,1,25,19,23,2026-12-13
+2,Cosamala,BPNAV,Navarra,isbn,1,46,32,46,2026-12-13
+3,El hijo del oligarca,BPAND,Andalucía,isbn,5,20,9,19,2026-12-13
+3,El hijo del oligarca,BPARA,Aragón,isbn,1,10,6,10,2026-12-13
+3,El hijo del oligarca,BPAST,Asturias,isbn,3,14,11,14,2026-12-13
+3,El hijo del oligarca,BPCAN,Cantabria,isbn,1,6,5,6,2026-12-13
+3,El hijo del oligarca,BPCLM,Castilla-La Mancha,isbn,2,,,,2026-12-13
+3,El hijo del oligarca,BPCYL,Castilla y León,isbn,1,30,23,30,2026-12-13
+3,El hijo del oligarca,BPCMA,Comunidad de Madrid,isbn,1,16,12,16,2026-12-13
+3,El hijo del oligarca,BPGAL,Galicia,isbn,1,18,12,16,2026-12-13
+3,El hijo del oligarca,BPNAV,Navarra,isbn,1,27,16,27,2026-12-13
+4,"Principio, medio, fin",BPAND,Andalucía,isbn,3,38,17,38,2026-12-13
+4,"Principio, medio, fin",BPARA,Aragón,isbn,1,26,12,16,2026-12-13
+4,"Principio, medio, fin",BPAST,Asturias,isbn,3,16,11,15,2026-12-13
+4,"Principio, medio, fin",BPCAN,Cantabria,isbn,1,16,9,16,2026-12-13
+4,"Principio, medio, fin",BPCLM,Castilla-La Mancha,isbn,3,,,,2026-12-13
+4,"Principio, medio, fin",BPCYL,Castilla y León,isbn,1,42,26,42,2026-12-13
+4,"Principio, medio, fin",BPCMA,Comunidad de Madrid,isbn,1,69,50,54,2026-12-13
+4,"Principio, medio, fin",BPGAL,Galicia,isbn,2,31,15,26,2026-12-13
+4,"Principio, medio, fin",BPNAV,Navarra,isbn,1,38,20,38,2026-12-13
+5,Indignidad,BPAND,Andalucía,isbn,2,26,5,26,2026-12-13
+5,Indignidad,BPARA,Aragón,isbn,1,7,2,7,2026-12-13
+5,Indignidad,BPAST,Asturias,isbn,2,16,6,16,2026-12-13
+5,Indignidad,BPCAN,Cantabria,isbn,1,7,3,7,2026-12-13
+5,Indignidad,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+5,Indignidad,BPCYL,Castilla y León,isbn,1,22,10,22,2026-12-13
+5,Indignidad,BPCMA,Comunidad de Madrid,isbn,1,43,20,40,2026-12-13
+5,Indignidad,BPGAL,Galicia,isbn,1,19,9,18,2026-12-13
+5,Indignidad,BPNAV,Navarra,isbn,1,18,7,18,2026-12-13
+6,Despedidas,BPAND,Andalucía,isbn,5,55,18,55,2026-12-13
+6,Despedidas,BPARA,Aragón,isbn,1,16,6,15,2026-12-13
+6,Despedidas,BPAST,Asturias,isbn,5,82,22,56,2026-12-13
+6,Despedidas,BPCAN,Cantabria,isbn,1,17,10,17,2026-12-13
+6,Despedidas,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+6,Despedidas,BPCYL,Castilla y León,isbn,1,94,28,55,2026-12-13
+6,Despedidas,BPCMA,Comunidad de Madrid,isbn,1,101,62,90,2026-12-13
+6,Despedidas,BPGAL,Galicia,isbn,2,27,18,22,2026-12-13
+6,Despedidas,BPNAV,Navarra,isbn,1,32,13,32,2026-12-13
+7,Pajaritos preñados,BPAND,Andalucía,isbn,1,38,20,38,2026-12-13
+7,Pajaritos preñados,BPARA,Aragón,isbn,1,16,4,16,2026-12-13
+7,Pajaritos preñados,BPAST,Asturias,isbn,1,25,11,25,2026-12-13
+7,Pajaritos preñados,BPCAN,Cantabria,isbn,1,11,4,11,2026-12-13
+7,Pajaritos preñados,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+7,Pajaritos preñados,BPCYL,Castilla y León,isbn,1,42,24,42,2026-12-13
+7,Pajaritos preñados,BPCMA,Comunidad de Madrid,isbn,1,28,21,27,2026-12-13
+7,Pajaritos preñados,BPGAL,Galicia,isbn,1,25,22,22,2026-12-13
+7,Pajaritos preñados,BPNAV,Navarra,isbn,1,38,12,38,2026-12-13
+8,Todos mis pecados y la mitad de mi dolor,BPAND,Andalucía,isbn,1,10,6,10,2026-12-13
+8,Todos mis pecados y la mitad de mi dolor,BPARA,Aragón,isbn,1,6,4,6,2026-12-13
+8,Todos mis pecados y la mitad de mi dolor,BPAST,Asturias,isbn,1,12,6,12,2026-12-13
+8,Todos mis pecados y la mitad de mi dolor,BPCAN,Cantabria,isbn,1,2,2,2,2026-12-13
+8,Todos mis pecados y la mitad de mi dolor,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+8,Todos mis pecados y la mitad de mi dolor,BPCYL,Castilla y León,isbn,1,16,12,16,2026-12-13
+8,Todos mis pecados y la mitad de mi dolor,BPCMA,Comunidad de Madrid,isbn,1,40,30,23,2026-12-13
+8,Todos mis pecados y la mitad de mi dolor,BPGAL,Galicia,isbn,1,10,9,10,2026-12-13
+8,Todos mis pecados y la mitad de mi dolor,BPNAV,Navarra,isbn,1,9,5,9,2026-12-13
+9,Reliquia,BPAND,Andalucía,isbn,4,18,5,18,2026-12-13
+9,Reliquia,BPARA,Aragón,isbn,1,5,2,5,2026-12-13
+9,Reliquia,BPAST,Asturias,isbn,4,16,5,16,2026-12-13
+9,Reliquia,BPCAN,Cantabria,isbn,1,8,1,8,2026-12-13
+9,Reliquia,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+9,Reliquia,BPCYL,Castilla y León,isbn,1,17,7,17,2026-12-13
+9,Reliquia,BPCMA,Comunidad de Madrid,isbn,1,54,34,37,2026-12-13
+9,Reliquia,BPGAL,Galicia,isbn,1,25,2,3,2026-12-13
+9,Reliquia,BPNAV,Navarra,isbn,1,20,7,20,2026-12-13
+10,Coloquio de invierno,BPAND,Andalucía,isbn,3,135,39,132,2026-12-13
+10,Coloquio de invierno,BPARA,Aragón,isbn,2,57,13,56,2026-12-13
+10,Coloquio de invierno,BPAST,Asturias,isbn,2,54,13,53,2026-12-13
+10,Coloquio de invierno,BPCAN,Cantabria,isbn,1,28,13,28,2026-12-13
+10,Coloquio de invierno,BPCLM,Castilla-La Mancha,isbn,4,,,,2026-12-13
+10,Coloquio de invierno,BPCYL,Castilla y León,isbn,1,175,46,154,2026-12-13
+10,Coloquio de invierno,BPCMA,Comunidad de Madrid,isbn,1,192,82,140,2026-12-13
+10,Coloquio de invierno,BPGAL,Galicia,isbn,1,25,14,17,2026-12-13
+10,Coloquio de invierno,BPNAV,Navarra,isbn,1,53,14,53,2026-12-13
+11,Era todo el mismo hueco,BPAND,Andalucía,isbn,1,7,1,6,2026-12-13
+11,Era todo el mismo hueco,BPARA,Aragón,isbn,1,2,2,2,2026-12-13
+11,Era todo el mismo hueco,BPAST,Asturias,isbn,1,4,0,4,2026-12-13
+11,Era todo el mismo hueco,BPCAN,Cantabria,isbn,1,1,1,1,2026-12-13
+11,Era todo el mismo hueco,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+11,Era todo el mismo hueco,BPCYL,Castilla y León,isbn,1,8,0,8,2026-12-13
+11,Era todo el mismo hueco,BPCMA,Comunidad de Madrid,isbn,1,43,10,26,2026-12-13
+11,Era todo el mismo hueco,BPGAL,Galicia,isbn,1,7,2,6,2026-12-13
+11,Era todo el mismo hueco,BPNAV,Navarra,isbn,1,20,7,20,2026-12-13
+12,El viaje,BPAND,Andalucía,isbn,1,75,12,45,2026-12-13
+12,El viaje,BPARA,Aragón,isbn,1,25,5,25,2026-12-13
+12,El viaje,BPAST,Asturias,isbn,1,32,12,32,2026-12-13
+12,El viaje,BPCAN,Cantabria,isbn,1,13,4,13,2026-12-13
+12,El viaje,BPCLM,Castilla-La Mancha,isbn,2,,,,2026-12-13
+12,El viaje,BPCYL,Castilla y León,isbn,1,76,26,75,2026-12-13
+12,El viaje,BPCMA,Comunidad de Madrid,isbn,1,61,34,61,2026-12-13
+12,El viaje,BPGAL,Galicia,isbn,1,25,8,22,2026-12-13
+12,El viaje,BPNAV,Navarra,isbn,1,38,12,38,2026-12-13
+13,Lo que podemos saber,BPAND,Andalucía,isbn,2,19,7,19,2026-12-13
+13,Lo que podemos saber,BPARA,Aragón,isbn,1,7,3,7,2026-12-13
+13,Lo que podemos saber,BPAST,Asturias,isbn,2,18,7,17,2026-12-13
+13,Lo que podemos saber,BPCAN,Cantabria,isbn,1,7,3,7,2026-12-13
+13,Lo que podemos saber,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+13,Lo que podemos saber,BPCYL,Castilla y León,isbn,1,40,19,40,2026-12-13
+13,Lo que podemos saber,BPCMA,Comunidad de Madrid,isbn,1,22,15,22,2026-12-13
+13,Lo que podemos saber,BPGAL,Galicia,isbn,1,12,12,11,2026-12-13
+13,Lo que podemos saber,BPNAV,Navarra,isbn,1,25,12,24,2026-12-13
+14,A oscuras,BPAND,Andalucía,isbn,2,18,10,18,2026-12-13
+14,A oscuras,BPARA,Aragón,isbn,1,4,2,4,2026-12-13
+14,A oscuras,BPAST,Asturias,isbn,2,17,5,17,2026-12-13
+14,A oscuras,BPCAN,Cantabria,isbn,1,3,1,3,2026-12-13
+14,A oscuras,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+14,A oscuras,BPCYL,Castilla y León,isbn,1,20,8,20,2026-12-13
+14,A oscuras,BPCMA,Comunidad de Madrid,isbn,1,57,35,52,2026-12-13
+14,A oscuras,BPGAL,Galicia,isbn,1,14,6,13,2026-12-13
+14,A oscuras,BPNAV,Navarra,isbn,1,6,4,6,2026-12-13
+15,Querida Sharik,BPAND,Andalucía,isbn,1,3,1,3,2026-12-13
+15,Querida Sharik,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+15,Querida Sharik,BPAST,Asturias,isbn,1,1,1,1,2026-12-13
+15,Querida Sharik,BPCAN,Cantabria,isbn,1,1,0,1,2026-12-13
+15,Querida Sharik,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+15,Querida Sharik,BPCYL,Castilla y León,isbn,1,3,3,3,2026-12-13
+15,Querida Sharik,BPCMA,Comunidad de Madrid,isbn,1,7,4,7,2026-12-13
+15,Querida Sharik,BPGAL,Galicia,isbn,1,1,0,1,2026-12-13
+15,Querida Sharik,BPNAV,Navarra,isbn,1,3,2,3,2026-12-13
+16,La bola,BPAND,Andalucía,isbn,2,13,7,12,2026-12-13
+16,La bola,BPARA,Aragón,isbn,2,7,3,7,2026-12-13
+16,La bola,BPAST,Asturias,isbn,1,12,3,12,2026-12-13
+16,La bola,BPCAN,Cantabria,isbn,1,4,2,4,2026-12-13
+16,La bola,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+16,La bola,BPCYL,Castilla y León,isbn,1,16,9,16,2026-12-13
+16,La bola,BPCMA,Comunidad de Madrid,isbn,1,22,11,22,2026-12-13
+16,La bola,BPGAL,Galicia,isbn,1,16,5,15,2026-12-13
+16,La bola,BPNAV,Navarra,isbn,1,6,1,6,2026-12-13
+17,Historias de fantasmas,BPAND,Andalucía,isbn,1,41,13,41,2026-12-13
+17,Historias de fantasmas,BPARA,Aragón,isbn,1,19,11,18,2026-12-13
+17,Historias de fantasmas,BPAST,Asturias,isbn,1,31,8,31,2026-12-13
+17,Historias de fantasmas,BPCAN,Cantabria,isbn,1,16,5,16,2026-12-13
+17,Historias de fantasmas,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+17,Historias de fantasmas,BPCYL,Castilla y León,isbn,1,36,14,36,2026-12-13
+17,Historias de fantasmas,BPCMA,Comunidad de Madrid,isbn,1,84,54,56,2026-12-13
+17,Historias de fantasmas,BPGAL,Galicia,isbn,1,25,6,23,2026-12-13
+17,Historias de fantasmas,BPNAV,Navarra,isbn,1,29,17,29,2026-12-13
+18,Tío grande,BPAND,Andalucía,isbn,4,18,12,18,2026-12-13
+18,Tío grande,BPARA,Aragón,isbn,2,12,8,12,2026-12-13
+18,Tío grande,BPAST,Asturias,isbn,3,15,9,15,2026-12-13
+18,Tío grande,BPCAN,Cantabria,isbn,1,5,1,5,2026-12-13
+18,Tío grande,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+18,Tío grande,BPCYL,Castilla y León,isbn,1,26,14,26,2026-12-13
+18,Tío grande,BPCMA,Comunidad de Madrid,isbn,1,25,18,25,2026-12-13
+18,Tío grande,BPGAL,Galicia,isbn,1,17,12,16,2026-12-13
+18,Tío grande,BPNAV,Navarra,isbn,1,20,14,20,2026-12-13
+19,En todo hay una grieta y por ella entra la luz,BPAND,Andalucía,isbn,1,15,1,15,2026-12-13
+19,En todo hay una grieta y por ella entra la luz,BPARA,Aragón,isbn,1,2,0,2,2026-12-13
+19,En todo hay una grieta y por ella entra la luz,BPAST,Asturias,isbn,1,11,3,11,2026-12-13
+19,En todo hay una grieta y por ella entra la luz,BPCAN,Cantabria,isbn,1,2,0,2,2026-12-13
+19,En todo hay una grieta y por ella entra la luz,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+19,En todo hay una grieta y por ella entra la luz,BPCYL,Castilla y León,isbn,1,11,3,11,2026-12-13
+19,En todo hay una grieta y por ella entra la luz,BPCMA,Comunidad de Madrid,isbn,1,27,9,26,2026-12-13
+19,En todo hay una grieta y por ella entra la luz,BPGAL,Galicia,isbn,1,7,4,6,2026-12-13
+19,En todo hay una grieta y por ella entra la luz,BPNAV,Navarra,isbn,1,10,2,10,2026-12-13
+20,La chica más lista que conozco,BPAND,Andalucía,isbn,4,61,26,61,2026-12-13
+20,La chica más lista que conozco,BPARA,Aragón,isbn,1,36,10,33,2026-12-13
+20,La chica más lista que conozco,BPAST,Asturias,isbn,6,44,13,33,2026-12-13
+20,La chica más lista que conozco,BPCAN,Cantabria,isbn,1,19,8,19,2026-12-13
+20,La chica más lista que conozco,BPCLM,Castilla-La Mancha,isbn,2,,,,2026-12-13
+20,La chica más lista que conozco,BPCYL,Castilla y León,isbn,1,53,25,53,2026-12-13
+20,La chica más lista que conozco,BPCMA,Comunidad de Madrid,isbn,1,129,93,102,2026-12-13
+20,La chica más lista que conozco,BPGAL,Galicia,isbn,2,30,9,24,2026-12-13
+20,La chica más lista que conozco,BPNAV,Navarra,isbn,1,46,21,45,2026-12-13
+21,La revuelta de los copistas,BPAND,Andalucía,isbn,1,5,3,5,2026-12-13
+21,La revuelta de los copistas,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+21,La revuelta de los copistas,BPAST,Asturias,no_encontrado,0,,,,2026-12-13
+21,La revuelta de los copistas,BPCAN,Cantabria,isbn,1,1,0,1,2026-12-13
+21,La revuelta de los copistas,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+21,La revuelta de los copistas,BPCYL,Castilla y León,isbn,1,2,2,2,2026-12-13
+21,La revuelta de los copistas,BPCMA,Comunidad de Madrid,no_encontrado,0,,,,2026-12-13
+21,La revuelta de los copistas,BPGAL,Galicia,isbn,1,2,2,2,2026-12-13
+21,La revuelta de los copistas,BPNAV,Navarra,no_encontrado,0,,,,2026-12-13
+22,Un destino común,BPAND,Andalucía,no_encontrado,0,,,,2026-12-13
+22,Un destino común,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+22,Un destino común,BPAST,Asturias,no_encontrado,0,,,,2026-12-13
+22,Un destino común,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+22,Un destino común,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+22,Un destino común,BPCYL,Castilla y León,isbn,1,1,0,1,2026-12-13
+22,Un destino común,BPCMA,Comunidad de Madrid,no_encontrado,0,,,,2026-12-13
+22,Un destino común,BPGAL,Galicia,no_encontrado,0,,,,2026-12-13
+22,Un destino común,BPNAV,Navarra,no_encontrado,0,,,,2026-12-13
+23,El soñador de refugios,BPAND,Andalucía,isbn,1,0,0,0,2026-12-13
+23,El soñador de refugios,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+23,El soñador de refugios,BPAST,Asturias,no_encontrado,0,,,,2026-12-13
+23,El soñador de refugios,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+23,El soñador de refugios,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+23,El soñador de refugios,BPCYL,Castilla y León,isbn,1,1,0,1,2026-12-13
+23,El soñador de refugios,BPCMA,Comunidad de Madrid,no_encontrado,0,,,,2026-12-13
+23,El soñador de refugios,BPGAL,Galicia,isbn,1,1,0,1,2026-12-13
+23,El soñador de refugios,BPNAV,Navarra,no_encontrado,0,,,,2026-12-13
+24,Fantasma,BPAND,Andalucía,isbn,2,25,14,25,2026-12-13
+24,Fantasma,BPARA,Aragón,isbn,1,7,3,7,2026-12-13
+24,Fantasma,BPAST,Asturias,isbn,3,19,7,19,2026-12-13
+24,Fantasma,BPCAN,Cantabria,isbn,1,4,3,4,2026-12-13
+24,Fantasma,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+24,Fantasma,BPCYL,Castilla y León,isbn,1,27,19,27,2026-12-13
+24,Fantasma,BPCMA,Comunidad de Madrid,isbn,1,27,16,27,2026-12-13
+24,Fantasma,BPGAL,Galicia,isbn,2,15,10,15,2026-12-13
+24,Fantasma,BPNAV,Navarra,isbn,1,22,12,22,2026-12-13
+25,Yesteryear,BPAND,Andalucía,isbn,2,5,4,5,2026-12-13
+25,Yesteryear,BPARA,Aragón,isbn,1,9,2,9,2026-12-13
+25,Yesteryear,BPAST,Asturias,isbn,5,21,10,20,2026-12-13
+25,Yesteryear,BPCAN,Cantabria,isbn,1,13,7,13,2026-12-13
+25,Yesteryear,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+25,Yesteryear,BPCYL,Castilla y León,isbn,1,51,32,51,2026-12-13
+25,Yesteryear,BPCMA,Comunidad de Madrid,isbn,1,84,71,82,2026-12-13
+25,Yesteryear,BPGAL,Galicia,isbn,1,25,16,20,2026-12-13
+25,Yesteryear,BPNAV,Navarra,isbn,1,21,13,21,2026-12-13
+26,El señor Búho y el País de los Muertos,BPAND,Andalucía,isbn,1,3,1,3,2026-12-13
+26,El señor Búho y el País de los Muertos,BPARA,Aragón,isbn,1,1,1,1,2026-12-13
+26,El señor Búho y el País de los Muertos,BPAST,Asturias,isbn,2,4,0,4,2026-12-13
+26,El señor Búho y el País de los Muertos,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+26,El señor Búho y el País de los Muertos,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+26,El señor Búho y el País de los Muertos,BPCYL,Castilla y León,isbn,1,7,2,7,2026-12-13
+26,El señor Búho y el País de los Muertos,BPCMA,Comunidad de Madrid,isbn,1,13,5,13,2026-12-13
+26,El señor Búho y el País de los Muertos,BPGAL,Galicia,isbn,1,5,1,5,2026-12-13
+26,El señor Búho y el País de los Muertos,BPNAV,Navarra,isbn,1,3,0,3,2026-12-13
+27,El paisaje es un grito,BPAND,Andalucía,no_encontrado,0,,,,2026-12-13
+27,El paisaje es un grito,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+27,El paisaje es un grito,BPAST,Asturias,isbn,2,2,0,2,2026-12-13
+27,El paisaje es un grito,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+27,El paisaje es un grito,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+27,El paisaje es un grito,BPCYL,Castilla y León,isbn,1,6,1,5,2026-12-13
+27,El paisaje es un grito,BPCMA,Comunidad de Madrid,isbn,1,34,3,18,2026-12-13
+27,El paisaje es un grito,BPGAL,Galicia,isbn,1,2,1,2,2026-12-13
+27,El paisaje es un grito,BPNAV,Navarra,isbn,1,3,1,3,2026-12-13
+28,La República,BPAND,Andalucía,isbn,2,6,6,6,2026-12-13
+28,La República,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+28,La República,BPAST,Asturias,isbn,1,5,5,5,2026-12-13
+28,La República,BPCAN,Cantabria,isbn,1,1,1,1,2026-12-13
+28,La República,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+28,La República,BPCYL,Castilla y León,isbn,1,10,7,10,2026-12-13
+28,La República,BPCMA,Comunidad de Madrid,isbn,1,14,11,14,2026-12-13
+28,La República,BPGAL,Galicia,isbn,1,4,3,4,2026-12-13
+28,La República,BPNAV,Navarra,isbn,1,4,2,4,2026-12-13
+29,El pastor y los lobos,BPAND,Andalucía,isbn,1,17,9,17,2026-12-13
+29,El pastor y los lobos,BPARA,Aragón,isbn,1,4,2,4,2026-12-13
+29,El pastor y los lobos,BPAST,Asturias,isbn,1,10,5,10,2026-12-13
+29,El pastor y los lobos,BPCAN,Cantabria,isbn,1,4,2,4,2026-12-13
+29,El pastor y los lobos,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+29,El pastor y los lobos,BPCYL,Castilla y León,isbn,1,34,22,34,2026-12-13
+29,El pastor y los lobos,BPCMA,Comunidad de Madrid,isbn,1,20,15,20,2026-12-13
+29,El pastor y los lobos,BPGAL,Galicia,isbn,1,14,7,14,2026-12-13
+29,El pastor y los lobos,BPNAV,Navarra,isbn,1,13,5,13,2026-12-13
+30,Esta es tu casa,BPAND,Andalucía,isbn,1,7,3,7,2026-12-13
+30,Esta es tu casa,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+30,Esta es tu casa,BPAST,Asturias,isbn,1,11,3,11,2026-12-13
+30,Esta es tu casa,BPCAN,Cantabria,isbn,1,5,1,5,2026-12-13
+30,Esta es tu casa,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+30,Esta es tu casa,BPCYL,Castilla y León,isbn,1,16,11,16,2026-12-13
+30,Esta es tu casa,BPCMA,Comunidad de Madrid,isbn,1,17,7,17,2026-12-13
+30,Esta es tu casa,BPGAL,Galicia,isbn,1,7,3,7,2026-12-13
+30,Esta es tu casa,BPNAV,Navarra,isbn,1,11,5,11,2026-12-13
+31,Última escala,BPAND,Andalucía,isbn,1,32,23,15,2026-12-13
+31,Última escala,BPARA,Aragón,isbn,1,3,3,3,2026-12-13
+31,Última escala,BPAST,Asturias,isbn,1,6,3,6,2026-12-13
+31,Última escala,BPCAN,Cantabria,isbn,1,17,5,17,2026-12-13
+31,Última escala,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+31,Última escala,BPCYL,Castilla y León,isbn,1,18,13,18,2026-12-13
+31,Última escala,BPCMA,Comunidad de Madrid,isbn,1,28,14,28,2026-12-13
+31,Última escala,BPGAL,Galicia,isbn,1,9,1,8,2026-12-13
+31,Última escala,BPNAV,Navarra,isbn,1,5,0,5,2026-12-13
+32,Maite,BPAND,Andalucía,isbn,8,287,90,268,2026-12-13
+32,Maite,BPARA,Aragón,isbn,1,101,38,96,2026-12-13
+32,Maite,BPAST,Asturias,isbn,8,86,31,84,2026-12-13
+32,Maite,BPCAN,Cantabria,isbn,1,46,19,44,2026-12-13
+32,Maite,BPCLM,Castilla-La Mancha,isbn,3,,,,2026-12-13
+32,Maite,BPCYL,Castilla y León,isbn,1,242,111,234,2026-12-13
+32,Maite,BPCMA,Comunidad de Madrid,isbn,1,205,132,161,2026-12-13
+32,Maite,BPGAL,Galicia,isbn,3,35,13,29,2026-12-13
+32,Maite,BPNAV,Navarra,isbn,1,82,36,79,2026-12-13
+33,La mochila. Vida de Muñagorri,BPAND,Andalucía,isbn,3,3,1,3,2026-12-13
+33,La mochila. Vida de Muñagorri,BPARA,Aragón,isbn,1,3,2,3,2026-12-13
+33,La mochila. Vida de Muñagorri,BPAST,Asturias,no_encontrado,0,,,,2026-12-13
+33,La mochila. Vida de Muñagorri,BPCAN,Cantabria,isbn,1,1,0,1,2026-12-13
+33,La mochila. Vida de Muñagorri,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+33,La mochila. Vida de Muñagorri,BPCYL,Castilla y León,isbn,1,8,4,8,2026-12-13
+33,La mochila. Vida de Muñagorri,BPCMA,Comunidad de Madrid,no_encontrado,0,,,,2026-12-13
+33,La mochila. Vida de Muñagorri,BPGAL,Galicia,isbn,1,3,3,3,2026-12-13
+33,La mochila. Vida de Muñagorri,BPNAV,Navarra,isbn,1,20,14,20,2026-12-13
+34,La boca llena de trigo,BPAND,Andalucía,isbn,3,17,6,17,2026-12-13
+34,La boca llena de trigo,BPARA,Aragón,isbn,1,2,0,2,2026-12-13
+34,La boca llena de trigo,BPAST,Asturias,isbn,3,9,5,9,2026-12-13
+34,La boca llena de trigo,BPCAN,Cantabria,isbn,1,2,1,2,2026-12-13
+34,La boca llena de trigo,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+34,La boca llena de trigo,BPCYL,Castilla y León,isbn,1,12,6,12,2026-12-13
+34,La boca llena de trigo,BPCMA,Comunidad de Madrid,isbn,1,33,14,28,2026-12-13
+34,La boca llena de trigo,BPGAL,Galicia,isbn,1,10,4,8,2026-12-13
+34,La boca llena de trigo,BPNAV,Navarra,isbn,1,6,2,6,2026-12-13
+35,Las jefas,BPAND,Andalucía,isbn,1,18,2,18,2026-12-13
+35,Las jefas,BPARA,Aragón,isbn,2,8,0,8,2026-12-13
+35,Las jefas,BPAST,Asturias,isbn,2,14,4,14,2026-12-13
+35,Las jefas,BPCAN,Cantabria,isbn,1,4,0,4,2026-12-13
+35,Las jefas,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+35,Las jefas,BPCYL,Castilla y León,isbn,1,25,8,25,2026-12-13
+35,Las jefas,BPCMA,Comunidad de Madrid,isbn,1,47,15,41,2026-12-13
+35,Las jefas,BPGAL,Galicia,isbn,1,14,2,12,2026-12-13
+35,Las jefas,BPNAV,Navarra,isbn,1,18,3,18,2026-12-13
+36,Mirar el Prado,BPAND,Andalucía,no_encontrado,0,,,,2026-12-13
+36,Mirar el Prado,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+36,Mirar el Prado,BPAST,Asturias,no_encontrado,0,,,,2026-12-13
+36,Mirar el Prado,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+36,Mirar el Prado,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+36,Mirar el Prado,BPCYL,Castilla y León,isbn,1,1,0,1,2026-12-13
+36,Mirar el Prado,BPCMA,Comunidad de Madrid,no_encontrado,0,,,,2026-12-13
+36,Mirar el Prado,BPGAL,Galicia,isbn,1,0,0,0,2026-12-13
+36,Mirar el Prado,BPNAV,Navarra,no_encontrado,0,,,,2026-12-13
+37,Redimir y adoctrinar: El Patronato de Protección a la Mujer (1941-1985),BPAND,Andalucía,isbn,4,30,11,29,2026-12-13
+37,Redimir y adoctrinar: El Patronato de Protección a la Mujer (1941-1985),BPARA,Aragón,isbn,1,5,1,5,2026-12-13
+37,Redimir y adoctrinar: El Patronato de Protección a la Mujer (1941-1985),BPAST,Asturias,isbn,4,15,7,15,2026-12-13
+37,Redimir y adoctrinar: El Patronato de Protección a la Mujer (1941-1985),BPCAN,Cantabria,isbn,1,2,0,2,2026-12-13
+37,Redimir y adoctrinar: El Patronato de Protección a la Mujer (1941-1985),BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+37,Redimir y adoctrinar: El Patronato de Protección a la Mujer (1941-1985),BPCYL,Castilla y León,isbn,1,22,10,22,2026-12-13
+37,Redimir y adoctrinar: El Patronato de Protección a la Mujer (1941-1985),BPCMA,Comunidad de Madrid,isbn,1,42,22,38,2026-12-13
+37,Redimir y adoctrinar: El Patronato de Protección a la Mujer (1941-1985),BPGAL,Galicia,isbn,1,24,11,22,2026-12-13
+37,Redimir y adoctrinar: El Patronato de Protección a la Mujer (1941-1985),BPNAV,Navarra,isbn,1,32,7,32,2026-12-13
+38,Al 2040,BPAND,Andalucía,isbn,1,1,0,1,2026-12-13
+38,Al 2040,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+38,Al 2040,BPAST,Asturias,no_encontrado,0,,,,2026-12-13
+38,Al 2040,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+38,Al 2040,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+38,Al 2040,BPCYL,Castilla y León,isbn,1,1,1,1,2026-12-13
+38,Al 2040,BPCMA,Comunidad de Madrid,isbn,1,3,1,3,2026-12-13
+38,Al 2040,BPGAL,Galicia,no_encontrado,0,,,,2026-12-13
+38,Al 2040,BPNAV,Navarra,isbn,1,1,0,1,2026-12-13
+39,Arca,BPAND,Andalucía,isbn,1,10,2,10,2026-12-13
+39,Arca,BPARA,Aragón,isbn,1,4,1,4,2026-12-13
+39,Arca,BPAST,Asturias,isbn,1,70,8,40,2026-12-13
+39,Arca,BPCAN,Cantabria,isbn,1,4,0,4,2026-12-13
+39,Arca,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+39,Arca,BPCYL,Castilla y León,isbn,1,27,3,27,2026-12-13
+39,Arca,BPCMA,Comunidad de Madrid,isbn,1,54,15,30,2026-12-13
+39,Arca,BPGAL,Galicia,isbn,1,15,5,15,2026-12-13
+39,Arca,BPNAV,Navarra,isbn,1,8,1,8,2026-12-13
+40,Nostalgia del papel,BPAND,Andalucía,no_encontrado,0,,,,2026-12-13
+40,Nostalgia del papel,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+40,Nostalgia del papel,BPAST,Asturias,no_encontrado,0,,,,2026-12-13
+40,Nostalgia del papel,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+40,Nostalgia del papel,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+40,Nostalgia del papel,BPCYL,Castilla y León,isbn,1,3,1,3,2026-12-13
+40,Nostalgia del papel,BPCMA,Comunidad de Madrid,no_encontrado,0,,,,2026-12-13
+40,Nostalgia del papel,BPGAL,Galicia,isbn,1,1,0,1,2026-12-13
+40,Nostalgia del papel,BPNAV,Navarra,no_encontrado,0,,,,2026-12-13
+41,La reina de otoño,BPAND,Andalucía,isbn,1,1,0,1,2026-12-13
+41,La reina de otoño,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+41,La reina de otoño,BPAST,Asturias,isbn,1,0,0,0,2026-12-13
+41,La reina de otoño,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+41,La reina de otoño,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+41,La reina de otoño,BPCYL,Castilla y León,isbn,1,3,2,3,2026-12-13
+41,La reina de otoño,BPCMA,Comunidad de Madrid,isbn,1,4,2,4,2026-12-13
+41,La reina de otoño,BPGAL,Galicia,isbn,1,6,4,6,2026-12-13
+41,La reina de otoño,BPNAV,Navarra,isbn,1,2,0,2,2026-12-13
+42,Herscht 07769,BPAND,Andalucía,isbn,1,10,3,10,2026-12-13
+42,Herscht 07769,BPARA,Aragón,isbn,1,2,2,2,2026-12-13
+42,Herscht 07769,BPAST,Asturias,isbn,1,4,0,4,2026-12-13
+42,Herscht 07769,BPCAN,Cantabria,isbn,1,2,1,2,2026-12-13
+42,Herscht 07769,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+42,Herscht 07769,BPCYL,Castilla y León,isbn,1,15,7,15,2026-12-13
+42,Herscht 07769,BPCMA,Comunidad de Madrid,isbn,1,47,16,28,2026-12-13
+42,Herscht 07769,BPGAL,Galicia,isbn,1,7,2,6,2026-12-13
+42,Herscht 07769,BPNAV,Navarra,isbn,1,4,0,4,2026-12-13
+43,Islandia,BPAND,Andalucía,isbn,3,83,26,82,2026-12-13
+43,Islandia,BPARA,Aragón,isbn,1,54,17,54,2026-12-13
+43,Islandia,BPAST,Asturias,isbn,2,40,12,40,2026-12-13
+43,Islandia,BPCAN,Cantabria,isbn,1,27,10,27,2026-12-13
+43,Islandia,BPCLM,Castilla-La Mancha,isbn,2,,,,2026-12-13
+43,Islandia,BPCYL,Castilla y León,isbn,1,132,39,113,2026-12-13
+43,Islandia,BPCMA,Comunidad de Madrid,isbn,1,124,48,83,2026-12-13
+43,Islandia,BPGAL,Galicia,isbn,1,25,10,20,2026-12-13
+43,Islandia,BPNAV,Navarra,isbn,1,43,10,43,2026-12-13
+44,Lo intolerable,BPAND,Andalucía,no_encontrado,0,,,,2026-12-13
+44,Lo intolerable,BPARA,Aragón,isbn,1,1,1,1,2026-12-13
+44,Lo intolerable,BPAST,Asturias,no_encontrado,0,,,,2026-12-13
+44,Lo intolerable,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+44,Lo intolerable,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+44,Lo intolerable,BPCYL,Castilla y León,isbn,1,1,1,1,2026-12-13
+44,Lo intolerable,BPCMA,Comunidad de Madrid,isbn,1,0,0,0,2026-12-13
+44,Lo intolerable,BPGAL,Galicia,isbn,1,2,0,2,2026-12-13
+44,Lo intolerable,BPNAV,Navarra,no_encontrado,0,,,,2026-12-13
+45,El ángel de la Inteligencia Artificial,BPAND,Andalucía,isbn,3,6,3,6,2026-12-13
+45,El ángel de la Inteligencia Artificial,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+45,El ángel de la Inteligencia Artificial,BPAST,Asturias,isbn,2,5,0,5,2026-12-13
+45,El ángel de la Inteligencia Artificial,BPCAN,Cantabria,isbn,1,1,0,1,2026-12-13
+45,El ángel de la Inteligencia Artificial,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+45,El ángel de la Inteligencia Artificial,BPCYL,Castilla y León,isbn,1,8,5,8,2026-12-13
+45,El ángel de la Inteligencia Artificial,BPCMA,Comunidad de Madrid,isbn,1,1,1,1,2026-12-13
+45,El ángel de la Inteligencia Artificial,BPGAL,Galicia,isbn,1,5,4,5,2026-12-13
+45,El ángel de la Inteligencia Artificial,BPNAV,Navarra,isbn,1,2,1,2,2026-12-13
+46,Cómic radical,BPAND,Andalucía,isbn,1,3,1,3,2026-12-13
+46,Cómic radical,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+46,Cómic radical,BPAST,Asturias,isbn,1,1,0,1,2026-12-13
+46,Cómic radical,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+46,Cómic radical,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+46,Cómic radical,BPCYL,Castilla y León,no_encontrado,0,,,,2026-12-13
+46,Cómic radical,BPCMA,Comunidad de Madrid,isbn,1,3,0,3,2026-12-13
+46,Cómic radical,BPGAL,Galicia,isbn,1,1,0,1,2026-12-13
+46,Cómic radical,BPNAV,Navarra,no_encontrado,0,,,,2026-12-13
+47,Nosotras,BPAND,Andalucía,isbn,2,1,0,1,2026-12-13
+47,Nosotras,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+47,Nosotras,BPAST,Asturias,no_encontrado,0,,,,2026-12-13
+47,Nosotras,BPCAN,Cantabria,isbn,1,1,1,1,2026-12-13
+47,Nosotras,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+47,Nosotras,BPCYL,Castilla y León,isbn,1,4,4,4,2026-12-13
+47,Nosotras,BPCMA,Comunidad de Madrid,isbn,1,1,0,1,2026-12-13
+47,Nosotras,BPGAL,Galicia,isbn,1,3,3,2,2026-12-13
+47,Nosotras,BPNAV,Navarra,no_encontrado,0,,,,2026-12-13
+48,Oro líquido,BPAND,Andalucía,no_encontrado,0,,,,2026-12-13
+48,Oro líquido,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+48,Oro líquido,BPAST,Asturias,no_encontrado,0,,,,2026-12-13
+48,Oro líquido,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+48,Oro líquido,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+48,Oro líquido,BPCYL,Castilla y León,no_encontrado,0,,,,2026-12-13
+48,Oro líquido,BPCMA,Comunidad de Madrid,no_encontrado,0,,,,2026-12-13
+48,Oro líquido,BPGAL,Galicia,isbn,1,1,1,1,2026-12-13
+48,Oro líquido,BPNAV,Navarra,no_encontrado,0,,,,2026-12-13
+49,Una filosofía de la risa,BPAND,Andalucía,isbn,1,2,0,2,2026-12-13
+49,Una filosofía de la risa,BPARA,Aragón,no_encontrado,0,,,,2026-12-13
+49,Una filosofía de la risa,BPAST,Asturias,isbn,1,1,0,1,2026-12-13
+49,Una filosofía de la risa,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+49,Una filosofía de la risa,BPCLM,Castilla-La Mancha,isbn,1,,,,2026-12-13
+49,Una filosofía de la risa,BPCYL,Castilla y León,isbn,1,7,4,7,2026-12-13
+49,Una filosofía de la risa,BPCMA,Comunidad de Madrid,isbn,1,2,1,2,2026-12-13
+49,Una filosofía de la risa,BPGAL,Galicia,isbn,1,1,1,1,2026-12-13
+49,Una filosofía de la risa,BPNAV,Navarra,isbn,1,8,1,8,2026-12-13
+50,Cortesanos,BPAND,Andalucía,isbn,1,9,1,9,2026-12-13
+50,Cortesanos,BPARA,Aragón,isbn,1,2,0,2,2026-12-13
+50,Cortesanos,BPAST,Asturias,isbn,1,2,0,2,2026-12-13
+50,Cortesanos,BPCAN,Cantabria,no_encontrado,0,,,,2026-12-13
+50,Cortesanos,BPCLM,Castilla-La Mancha,no_encontrado,0,,,,2026-12-13
+50,Cortesanos,BPCYL,Castilla y León,isbn,1,2,0,2,2026-12-13
+50,Cortesanos,BPCMA,Comunidad de Madrid,isbn,1,18,3,18,2026-12-13
+50,Cortesanos,BPGAL,Galicia,isbn,2,2,1,1,2026-12-13
+50,Cortesanos,BPNAV,Navarra,isbn,1,1,0,1,2026-12-13
