@@ -64,4 +64,6 @@ Torres-Salinas, D. y Gallego Cuiñas, A. (2026). Letralia TOP50 Babelia: los 50 
 
 ## Uso de inteligencia artificial / Use of AI
 
-La recogida, los programas, el cálculo, la auditoría y la web se han hecho con la asistencia de modelos de Anthropic (Claude) a través de Claude Code, en diciembre de 2026. La IA también localizó las reseñas, listas y premios y redactó su juicio y resumen (marcados como tales). Las cifras de los indicadores salen de las respuestas de cada fuente, no de un modelo de lenguaje. Los autores son los responsables del contenido.
+Letralia TOP50 Babelia es una idea del equipo, que aportó el marco (la cultumetría crítica y los criterios del proyecto LETRAL-IA), eligió como base del índice el IFQ²A-index, definió qué debía ofrecer la web, dirigió el desarrollo y decidió su publicación. El equipo es el único responsable del contenido.
+
+Se ha desarrollado con la asistencia de modelos de Anthropic (Claude), a través de Claude Code, en diciembre de 2026: programaron la recogida, los cálculos, la auditoría y la web, redactaron los textos, propusieron las seis medidas del índice y localizaron las reseñas, otras listas y premios, con el juicio y el resumen de cada reseña (marcados como tales). Las cifras de los indicadores salen de las respuestas de cada fuente, no de un modelo de lenguaje.
