@@ -9,6 +9,7 @@ Sitio estático que mide la atención que recibió cada uno de los 50 libros de 
 *A static site measuring the attention each of the 50 books on Babelia's list received from bookshops, bestseller lists, the press and libraries, with a composite index (ICQ²A) compared against the critics' ranking.*
 
 - **Web**: https://letralia.github.io/letralia-top50-babelia/
+- **DOI de la web / Website DOI**: https://doi.org/10.5281/zenodo.25286731
 - **Datos / Data**: https://doi.org/10.5281/zenodo.25286512
 - **Proyecto / Project**: LETRAL-IA, [letralia.eu](https://letralia.eu) · [Letralia TOP10](https://letralia.github.io/letralia-top10/es/index.html)
 
@@ -59,7 +60,7 @@ Cada medida se divide por el máximo de los 50. A los recuentos se les suma 1 y 
 
 ## Cómo citar / How to cite
 
-Torres-Salinas, D. y Gallego Cuiñas, A. (2026). Letralia TOP50 Babelia: los 50 mejores libros de 2026 según Babelia, medidos con indicadores cultumétricos [plataforma web], versión 0.3. Proyecto LETRAL-IA, Universidad de Granada. https://letralia.github.io/letralia-top50-babelia/
+Torres-Salinas, D. y Gallego Cuiñas, A. (2026). Letralia TOP50 Babelia: los 50 mejores libros de 2026 según Babelia, medidos con indicadores cultumétricos [plataforma web], versión 0.3. Proyecto LETRAL-IA, Universidad de Granada. Zenodo. https://doi.org/10.5281/zenodo.25286731
 
 ## Uso de inteligencia artificial / Use of AI
 

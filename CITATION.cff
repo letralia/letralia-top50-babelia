@@ -5,6 +5,7 @@ title: "Letralia TOP50 Babelia: los 50 mejores libros de 2026 según Babelia, me
 version: "0.3"
 date-released: 2026-12-16
 license: CC-BY-NC-ND-4.0
+doi: "10.5281/zenodo.25286731"
 url: "https://letralia.github.io/letralia-top50-babelia/"
 repository-code: "https://github.com/letralia/letralia-top50-babelia"
 authors:
