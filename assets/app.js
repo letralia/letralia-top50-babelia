@@ -44,12 +44,11 @@
     bpp: { c: "var(--c-cc)", nombre: "Prestados", largo: "Ejemplares prestados", unidad: "prestados" },
     sem: { c: "var(--c-lib)", nombre: "Ventas", largo: "Semanas entre los más vendidos", unidad: "semanas" },
     rb: { c: "var(--c-rb)", nombre: "REBIUN", largo: "Presencia universitaria (REBIUN)", unidad: "centros", uno: "centro" },
-    wp: { c: "var(--c-wp)", nombre: "Wikipedia", largo: "Memoria enciclopédica (Wikipedia)", unidad: "vistas" },
-    gd: { c: "var(--c-gd)", nombre: "GD", largo: "Lectura social (GD)", unidad: "valoraciones" }
+    wp: { c: "var(--c-wp)", nombre: "Wikipedia", largo: "Memoria enciclopédica (Wikipedia)", unidad: "vistas" }
   };
   var SEIS = ["lib", "pre", "bib", "ven", "ref", "tpr"];
-  var CONF = { alta: "alta", media: "media", baja: "baja", sin_dato: "sin dato", no_consultable: "no consultable" };
-  var ORDEN_CONF = ["alta", "media", "baja", "sin_dato", "no_consultable"];
+  var CONF = { alta: "alta", media: "media", baja: "baja", sin_dato: "sin dato" };
+  var ORDEN_CONF = ["alta", "media", "baja", "sin_dato"];
   var MESES_ET = R.meses.map(function (m) { return MES[Number(m.slice(5)) - 1].charAt(0).toUpperCase(); });
 
   /* valor de una medida en un libro, ya formateado */
@@ -83,7 +82,7 @@
       "<nav>" + nav.map(function (n) { return '<a href="' + n[0] + '"' + (pagina === n[2] || (pagina === "ficha" && n[2] === "inicio") ? ' class="activo"' : "") + ">" + n[1] + "</a>"; }).join("") + "</nav>";
     var arriba = document.createElement("div");
     arriba.className = "arriba";
-    arriba.innerHTML = '<a class="a-top10" href="https://letralia.github.io/letralia-top10/es/acerca.html" target="_blank" rel="noopener"><span class="a-nombre">Letralia <b class="top50">TOP10</b></span><span class="a-lema">La cima de la ficción editada en España, 2001-2025</span><span aria-hidden="true">↗</span></a>';
+    arriba.innerHTML = '<a class="a-top10" href="https://letralia.github.io/letralia-top10/" target="_blank" rel="noopener"><span class="a-nombre">Letralia <b class="top50">TOP10</b></span><span class="a-lema">La cima de la ficción editada en España, 2001-2025</span><span class="a-flecha" aria-hidden="true">↗</span></a>';
     document.body.insertBefore(arriba, main);
     document.body.insertBefore(cab, main);
     var pie = document.createElement("footer");
@@ -101,7 +100,7 @@
     var primero = libro(C.primero_icq), A = window.TOP50_AUDITORIA;
     var COLS = {
       indice: [["icq", "ICQ²A", "índice"], ["d", "Dif.", "con Babelia"], ["qn", "QN", "volumen"], ["ql", "QL", "intensidad"], ["lib", "Librerías", "con el libro"], ["pre", "Prensa", "piezas"], ["bib", "Bibliot.", "con el libro"], ["ven", "Ventas", "% semanas"], ["ref", "Refer.", "% prensa"], ["tpr", "Préstamo", "% ejempl."]],
-      plataformas: [["lib", "Librerías", "con el libro"], ["sem", "Ventas", "semanas en lista"], ["pre", "Prensa", "piezas"], ["bpe", "Bibl. públicas", "ejemplares"], ["bpp", "Prestados", "ese día"], ["rb", "REBIUN", "centros"], ["wp", "Wikipedia", "vistas del autor"], ["gd", "GD", "valoraciones"]]
+      plataformas: [["lib", "Librerías", "con el libro"], ["sem", "Ventas", "semanas en lista"], ["pre", "Prensa", "piezas"], ["bpe", "Bibl. públicas", "ejemplares"], ["bpp", "Prestados", "ese día"], ["rb", "REBIUN", "centros"], ["wp", "Wikipedia", "vistas del autor"]]
     };
     var h = '<div class="raya"><span></span><span></span><span></span><span></span><span></span></div>' +
       '<p class="vers">' + VER + " · " + fecha(R.fecha_datos) + "</p>" +
@@ -133,13 +132,13 @@
     main.innerHTML = h;
 
     var maximo = {};
-    ["icq", "qn", "ql", "lib", "pre", "bib", "ven", "ref", "tpr", "sem", "bpe", "bpp", "rb", "wp", "gd"].forEach(function (k) { maximo[k] = Math.max.apply(null, L.map(function (b) { return crudoNum(b, k) || 0; })); });
+    ["icq", "qn", "ql", "lib", "pre", "bib", "ven", "ref", "tpr", "sem", "bpe", "bpp", "rb", "wp"].forEach(function (k) { maximo[k] = Math.max.apply(null, L.map(function (b) { return crudoNum(b, k) || 0; })); });
 
     function celda(b, k) {
       if (k === "d") return '<td class="val">' + delta(b.icq.d) + '<span class="sub">n.º ' + b.icq.puesto + "</span></td>";
       var v = crudoNum(b, k), c = DIM[k].c, r = puestoDe(b, k);
       if (v == null) {
-        var t = k === "gd" ? "Goodreads bloqueó la consulta automática" : k === "rb" ? "Sin registro en REBIUN" : k === "wp" ? "Sin artículo del autor en Wikipedia en español" : "Sin dato";
+        var t = k === "rb" ? "Sin registro en REBIUN" : k === "wp" ? "Sin artículo del autor en Wikipedia en español" : "Sin dato";
         return '<td class="val"><span class="nc" title="' + t + '">—</span></td>';
       }
       var txt = est.ver === "puesto" ? (r == null ? "—" : "n.º " + r) : valor(b, k);
@@ -163,7 +162,7 @@
       });
       document.getElementById("leyenda").innerHTML = est.vista === "indice" ?
         "<span>" + SEIS.map(function (k) { return '<span class="chapa' + (DIM[k].dim === "QL" ? " ql" : "") + '" style="--c:' + DIM[k].c + '">' + DIM[k].letra + "</span>"; }).join("") + ' entre los diez primeros en cada medida: rellenas, las de volumen; con borde, las de intensidad</span><span><span class="delta sube">▲</span> los datos lo ponen más arriba que Babelia · <span class="delta baja">▼</span> más abajo</span>' :
-        "<span>Valores brutos de cada plataforma. Bibliotecas públicas: ocho redes autonómicas con ejemplares legibles. Wikipedia: vistas del artículo del autor en español, enero-noviembre de 2026. GD: solo " + R.n_dato.gd + " libros, sin puesto.</span>";
+        "<span>Valores brutos de cada plataforma. Bibliotecas públicas: ocho redes autonómicas con ejemplares legibles. Wikipedia: vistas del artículo del autor en español, enero-noviembre de 2026.</span>";
     }
     function pinta() {
       var cols = COLS[est.vista];
@@ -376,18 +375,10 @@
     else h += '<p class="nota">Ninguno localizado.</p>';
     h += "</div></div>";
 
-    var G = b.gd;
     h += '<div class="bloque" style="--c:var(--c-gd)"><h3><span class="punto"></span>Opinión de lectores</h3><dl>';
-    if (G.valoraciones == null) h += fila("Goodreads (GD)", '<span class="conf no_consultable">no consultable</span>');
-    else {
-      h += fila("Valoraciones en Goodreads (obra entera, todas las lenguas)", enlace(G.url, fmt(G.valoraciones)) + (G.media ? " · media " + String(G.media).replace(".", ",") : ""));
-      h += fila("Reseñas escritas en Goodreads", G.resenas != null ? fmt(G.resenas) + (G.resenas_es != null ? ' <span class="gris">(' + fmt(G.resenas_es) + " en español)</span>" : "") : "");
-      if (G.estrellas && G.estrellas.length === 5) { var mxE = Math.max.apply(null, G.estrellas.concat([1])); h += fila("Reparto de estrellas (de 1 a 5)", '<span class="estrellas">' + G.estrellas.map(function (n, i) { return '<i style="height:' + Math.max(4, 100 * n / mxE) + '%" title="' + (i + 1) + " " + plural(i + 1, "estrella", "estrellas") + ": " + fmt(n) + '"></i>'; }).join("") + "</span>"); }
-      if (G.titulo_original && G.titulo_original !== b.titulo) h += fila("Título original en Goodreads", esc(G.titulo_original));
-    }
     h += fila("Opiniones de lectores en Todostuslibros", b.ttl.opiniones != null ? enlace(b.ttl.url, fmt(b.ttl.opiniones)) : '<span class="gris">ninguna</span>');
     h += fila("Lectores que lo quieren leer en Open Library", b.ol.via === "isbn" ? fmt(b.ol.quiero_leer) : '<span class="gris">sin ficha</span>');
-    h += "</dl>" + (G.valoraciones == null ? '<p class="nota">Goodreads activó tres veces su control anti-bots ante las consultas automáticas del ' + fecha(R.fecha_datos) + " y no se ha esquivado. Solo hay dato de " + R.n_dato.gd + " libros.</p>" : '<p class="nota">Goodreads suma todas las ediciones y lenguas de la obra. Solo hay dato de ' + R.n_dato.gd + " libros, así que no se calcula puesto ni entra en el índice.</p>") + "</div>";
+    h += "</dl></div>";
 
     /* más datos */
     var O = b.oficial;
@@ -427,7 +418,7 @@
     var s = b.sello;
     h += '<h2 id="confianza">Confianza de las fuentes</h2><p>Qué se consultó para este libro, cómo se enlazó con él, qué devolvió y cuánta confianza merece. La regla de cada nivel está en <a href="metodo.html#confianza">Indicadores y fuentes</a>.</p>' +
       '<div class="sello"><div class="gran">' + s.con_dato + "<small> de " + s.consultadas + '</small></div><div><div class="barra-conf">' + ORDEN_CONF.map(function (k) { return s[k] ? '<i class="' + k + '" style="flex:' + s[k] + '" title="' + CONF[k] + ": " + s[k] + '"></i>' : ""; }).join("") + "</div>" +
-      "<span>fuentes con dato: " + [s.alta ? s.alta + " de confianza alta" : "", s.media ? s.media + " media" : "", s.baja ? s.baja + " baja" : ""].filter(Boolean).join(", ") + "." + (s.sin_dato || s.no_consultable ? " " + [s.sin_dato ? s.sin_dato + " sin dato" : "", s.no_consultable ? s.no_consultable + " no consultable" : ""].filter(Boolean).join(" y ") + "." : "") + "</span></div></div>" +
+      "<span>fuentes con dato: " + [s.alta ? s.alta + " de confianza alta" : "", s.media ? s.media + " media" : "", s.baja ? s.baja + " baja" : ""].filter(Boolean).join(", ") + "." + (s.sin_dato ? " " + s.sin_dato + " sin dato." : "") + "</span></div></div>" +
       '<table class="fuentes"><thead><tr><th>Fuente</th><th>Cómo se enlaza con el libro</th><th>Resultado</th><th>Confianza</th><th>Consulta</th></tr></thead><tbody>' +
       b.fuentes.map(function (f) {
         return '<tr><td class="fu"><b>' + (f.url ? enlace(f.url, esc(f.fuente)) : esc(f.fuente)) + "</b><small>" + esc(f.que) + "</small></td><td>" + esc(f.enlace) + "</td><td>" + esc(f.resultado) + (f.nota ? "<small>" + esc(f.nota) + "</small>" : "") + '</td><td><span class="conf ' + f.conf + '">' + CONF[f.conf] + '</span></td><td class="fe">' + (f.fecha ? fecha(f.fecha) : "") + "</td></tr>";
@@ -562,7 +553,7 @@
       '<h2 id="icq">El índice sintético ICQ²A</h2>' +
       '<div class="dos-col"><div><p>El ICQ²A (Índice Cultumétrico Cuantitativo-Cualitativo) adapta a los libros el <b>IFQ²A-index</b>, un índice bidimensional pensado para ordenar universidades por campos científicos (Torres-Salinas, Moreno-Torres, Delgado-López-Cózar y Herrera, 2011). Aquel combinaba tres indicadores de producción bruta y tres de calidad relativa; este combina tres medidas de volumen de atención y tres de intensidad.</p>' +
       "<p>El procedimiento es el del artículo, paso a paso:</p><ol class=\"plano\">" +
-      "<li><b>Seis medidas no restrictivas.</b> Solo entran medidas que tienen dato para los 50 libros, como pedía el artículo; por eso quedan fuera Wikipedia, REBIUN por separado y Goodreads. Además, son independientes de la lista: no cuentan las piezas de El País ni nada posterior al 11 de diciembre.</li>" +
+      "<li><b>Seis medidas no restrictivas.</b> Solo entran medidas que tienen dato para los 50 libros, como pedía el artículo; por eso quedan fuera Wikipedia y REBIUN por separado. Además, son independientes de la lista: no cuentan las piezas de El País ni nada posterior al 11 de diciembre.</li>" +
       "<li><b>Normalización por el máximo.</b> Cada medida se divide por el valor más alto de los 50, de modo que va de 0 a 1.</li>" +
       "<li><b>Dos dimensiones.</b> La cuantitativa, QN, es la raíz cúbica del producto de las tres medidas de volumen; la cualitativa, QL, la raíz cúbica del producto de las tres de intensidad.</li>" +
       "<li><b>El índice.</b> ICQ²A = QN × QL. Se presenta de 0 a 100.</li></ol>" +
@@ -600,7 +591,6 @@
       ind("rb", "REBIUN", "Centros universitarios", "Bibliotecas universitarias y de investigación con algún ejemplar. Es el indicador de presencia universitaria de Letralia TOP10. En el índice va sumado a las bibliotecas públicas.", [["Libros con dato", c.rb + " de 50"], ["Mediana", fmt(R.mediana.rb)], ["Máximo", fmt(R.maximo.rb)]]) +
       ind("wp", "Wikipedia", "Vistas del autor", "Vistas de usuarios, de enero a noviembre de 2026, del artículo del autor en Wikipedia en español; en la ficha, también en todas las lenguas. Mide al autor, no al libro.", [["Autores con artículo en español", c.wa_es + " de 50"], ["Mediana", fmt(R.mediana.wp)], ["Obras con artículo propio", c.wo + " de 50"]]) +
       ind("sem", "El Cultural y Todostuslibros", "Ventas, en bruto", "Semanas en las listas de El Cultural, mejor puesto y categoría; además, puesto en los 100 más vendidos de las librerías la semana del " + esc(R.ventas_top100_semana) + ".", [["Con semanas en lista", R.ventas_con_semanas + " de 50"], ["En los 100 de las librerías", R.ventas_top100 + " de 50"]]) +
-      ind("gd", "Goodreads", "Lectura social", "El indicador de lectura social de Letralia TOP10. Goodreads activó tres veces su control anti-bots ante las consultas automáticas y no se ha esquivado: solo hay dato de " + c.gd + " libros.", [["Libros con dato", c.gd + " de 50"], ["Puesto", "no se calcula"]], true) +
       "</div>" +
       '<table class="plana" style="margin-top:1.2rem;max-width:52rem"><thead><tr><th>Red de bibliotecas públicas</th><th class="d">Libros con registro</th><th class="d">Ejemplares</th><th class="d">Prestados</th></tr></thead><tbody>' +
       redes.map(function (x) { return "<tr><td>" + esc(x.nombre) + '</td><td class="d">' + x.con_registro + ' de 50</td><td class="d">' + (x.lee ? fmt(x.ejemplares) : '<span class="gris">no legibles</span>') + '</td><td class="d">' + (x.lee ? fmt(x.prestados) : "") + "</td></tr>"; }).join("") + "</tbody></table>" +
@@ -615,7 +605,6 @@
        ["REBIUN", "Centros con ejemplar", "ISBN; si no, título y autor con registro único de 2025-2026", c.rb, "índice (sumado)"],
        ["Wikipedia y Wikidata (autor)", "Vistas de 2026 en español y en todas las lenguas, país, año de nacimiento", "Artículo con el nombre exacto y ocupación compatible", c.wa + " (" + c.wa_es + " con artículo en español)", "ficha"],
        ["Wikipedia y Wikidata (obra)", "Vistas de 2026 en todas las lenguas", "Obra de ese autor en Wikidata con el mismo título", c.wo, "ficha"],
-       ["Goodreads", "Valoraciones, media, reseñas, estrellas", "ISBN o título y autor", c.gd, "ficha"],
        ["CCBIP", "Catálogo colectivo de bibliotecas públicas", "Título y autor; ISBN en el registro", c.cc, "ficha (con retraso)"],
        ["Open Library", "Ficha, ediciones enlazadas, lectores", "ISBN", c.ol, "ficha"],
        ["Búsqueda web asistida por IA", "Reseñas, entrevistas, otras listas y premios, con juicio y resumen", "Título y autor; cada enlace se comprueba después", c.ia, "ficha (muestra)"],
@@ -628,8 +617,7 @@
       [["alta", "El dato se enlaza con un identificador exacto (ISBN o Wikidata), o con título y autor exactos en un catálogo o en una lista publicada, y la respuesta de la fuente está archivada. Un cero observado (no aparece en ninguna de las listas leídas) también es un dato de confianza alta."],
        ["media", "El enlace depende de un nombre o de una consulta de texto (Google Noticias, búsqueda por título y autor), o el dato lo leyó una IA y solo se comprobó que el enlace responde y nombra el libro."],
        ["baja", "Coincidencia dudosa que se descarta, o enlaces que en su mayoría no se pudieron comprobar."],
-       ["sin_dato", "La fuente se consultó y no devolvió nada para el libro. No se convierte en cero."],
-       ["no_consultable", "La fuente no dejó consultarse de forma automática y no se ha forzado."]
+       ["sin_dato", "La fuente se consultó y no devolvió nada para el libro. No se convierte en cero."]
       ].map(function (f) { return '<tr><td><span class="conf ' + f[0] + '">' + CONF[f[0]] + "</span></td><td>" + f[1] + '</td><td class="d">' + fmt(cf[f[0]]) + " <small>(" + dec(100 * cf[f[0]] / totalConf, 0) + " %)</small></td></tr>"; }).join("") + "</tbody></table>" +
       '<p class="gris" style="font-size:0.88rem">' + fmt(totalConf) + " consultas en total: " + (totalConf / R.libros) + " fuentes por cada uno de los " + R.libros + " libros.</p>";
 
@@ -649,7 +637,7 @@
 
     h += '<h2 id="limites">Límites</h2><div class="limites">' +
       "<div><b>Un índice sintético simplifica.</b> El ICQ²A resume seis medidas en una cifra. Letralia TOP10 evita las notas globales; aquí se usa una porque el encargo es contrastar dos órdenes. Hay que leerlo siempre junto a sus dos dimensiones y a su horquilla.</div>" +
-      "<div><b>Goodreads no se pudo consultar.</b> El 13 de diciembre activó tres veces su control anti-bots: a las 13:33, ante una tanda rápida; a las 14:36, tras dieciséis peticiones a una cada 20 segundos, y a las 15:08, a la tercera petición. No se ha esquivado. Hay dato de " + c.gd + " libros; el resto se puede incorporar con un fichero del equipo.</div>" +
+      "<div><b>No hay medida de lectura social.</b> Letralia TOP10 usa Goodreads, pero el 13 de diciembre su control anti-bots bloqueó la consulta automática. No se ha esquivado, y por eso Goodreads no se usa aquí.</div>" +
       "<div><b>Faltan redes de bibliotecas.</b> Se consultaron nueve redes autonómicas. Las demás (Cataluña, Comunidad Valenciana, País Vasco, Murcia, Extremadura, Canarias, Baleares, La Rioja, Ceuta y Melilla) quedaron fuera: unas no respondieron a una petición normal y otras usan programas para los que no se preparó la consulta. En Castilla-La Mancha se sabe si hay registro, pero no cuántos ejemplares. Las cifras de bibliotecas son un mínimo y no representan a toda España.</div>" +
       "<div><b>Solo la edición española identificada.</b> Las bibliotecas y las librerías se consultan por el ISBN de una edición. Los ejemplares en catalán, euskera o gallego, los audiolibros y las ediciones de bolsillo no se suman.</div>" +
       "<div><b>Tiempo publicado.</b> Los libros salieron entre " + mesLargo(fechas[0]) + " y " + mesLargo(fechas[fechas.length - 1]) + ". Las medidas de volumen favorecen a los más antiguos. Y con muy pocas semanas en el mercado, la regla de Laplace da a un libro que no ha entrado en las listas de ventas una proporción algo mayor que a uno antiguo que tampoco ha entrado.</div>" +

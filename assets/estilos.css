@@ -37,13 +37,26 @@ main, .pie { max-width: var(--ancho); margin: 0 auto; padding: 0 1.2rem; }
 main { padding-top: 1.6rem; padding-bottom: 3rem; min-height: 60vh; }
 
 /* cabecera */
-/* enlace destacado a Letralia TOP10, arriba a la izquierda en todas las páginas */
-.arriba { max-width: var(--ancho); margin: 0 auto; padding: 0 1.2rem; }
-.a-top10 { display: inline-flex; align-items: baseline; gap: 0.8rem; max-width: 100%; background: var(--letral); color: var(--papel); text-decoration: none; padding: 0.42rem 0.95rem 0.48rem; line-height: 1.25; }
+/* enlace destacado al portal Letralia TOP10, centrado arriba en todas las páginas */
+.arriba { display: flex; justify-content: center; max-width: var(--ancho); margin: 0 auto; padding: 0 1.2rem; }
+.a-top10 { position: relative; overflow: hidden; isolation: isolate; transform-origin: top center; transition: transform 0.3s ease, box-shadow 0.3s ease; display: inline-flex; align-items: baseline; justify-content: center; gap: 0.8rem; max-width: 100%; background: var(--letral); color: var(--papel); text-decoration: none; padding: 0.42rem 0.95rem 0.48rem; line-height: 1.25; }
 .a-top10 .a-nombre { font-size: 1.08rem; white-space: nowrap; }
 .a-top10 .top50 { color: inherit; }
 .a-top10 .a-lema { font-size: 0.86rem; }
-.a-top10:hover { background: var(--tinta); }
+/* al pasar por encima: el negro entra desde el centro, la etiqueta crece un poco y la flecha sale */
+.a-top10::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--tinta); transform: scaleX(0); transition: transform 0.35s ease; }
+.a-top10 .a-flecha { display: inline-block; transition: transform 0.3s ease; }
+@media (hover: hover) {
+  .a-top10:hover { transform: scale(1.05); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22); }
+  .a-top10:hover::before { transform: scaleX(1); }
+  .a-top10:hover .a-flecha { transform: translate(4px, -3px) scale(1.25); }
+}
+.a-top10:focus-visible { outline: 2px solid var(--tinta); outline-offset: 2px; }
+.a-top10:focus-visible::before { transform: scaleX(1); }
+@media (prefers-reduced-motion: reduce) {
+  .a-top10, .a-top10::before, .a-top10 .a-flecha { transition: none; }
+  .a-top10:hover, .a-top10:hover .a-flecha { transform: none; }
+}
 .cab { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0.8rem 1.4rem;
   max-width: var(--ancho); margin: 0 auto; padding: 0.9rem 1.2rem; border-bottom: 1px solid var(--tinta); }
 .marca { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; font-size: 1.3rem; white-space: nowrap; }
@@ -112,7 +125,7 @@ table.rk tr:hover td { background: #fafafa; }
 .sello-mini { display: inline-flex; gap: 2px; vertical-align: middle; }
 .sello-mini i { width: 5px; height: 12px; display: inline-block; background: var(--tinta); }
 .sello-mini i.media { background: #8a8a8a; } .sello-mini i.baja { background: repeating-linear-gradient(135deg, #000 0 1.5px, #fff 1.5px 3px); outline: 1px solid #000; outline-offset: -1px; }
-.sello-mini i.sin_dato { background: #fff; outline: 1px solid var(--gris-claro); outline-offset: -1px; } .sello-mini i.no_consultable { background: #fff; outline: 1px dashed var(--c-gd); outline-offset: -1px; }
+.sello-mini i.sin_dato { background: #fff; outline: 1px solid var(--gris-claro); outline-offset: -1px; }
 .notas { font-size: 0.86rem; color: var(--gris-oscuro); margin-top: 1rem; max-width: 86ch; }
 .notas summary { cursor: pointer; font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; }
 .notas p { max-width: 86ch; margin: 0.5rem 0; }
@@ -210,8 +223,6 @@ details.mas > summary { cursor: pointer; font-size: 0.86rem; color: var(--gris-o
 .conf.baja::before { background: repeating-linear-gradient(135deg, #000 0 1.5px, #fff 1.5px 3.5px); }
 .conf.sin_dato::before { background: var(--papel); border-color: var(--gris-claro); }
 .conf.sin_dato { color: var(--gris); }
-.conf.no_consultable::before { background: var(--papel); border-color: var(--c-gd); border-style: dashed; }
-.conf.no_consultable { color: var(--c-gd); }
 .sello { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1rem 1.6rem; align-items: center; border-top: 1px solid var(--tinta); border-bottom: 1px solid var(--tinta); padding: 0.9rem 0; margin: 0.6rem 0 0.2rem; }
 .sello .gran { font-size: 2.3rem; font-weight: 500; line-height: 1; }
 .sello .gran small { font-size: 1rem; color: var(--gris); }
@@ -220,7 +231,7 @@ details.mas > summary { cursor: pointer; font-size: 0.86rem; color: var(--gris-o
 .sello .barra-conf i.media { background: #8a8a8a; }
 .sello .barra-conf i.baja { background: repeating-linear-gradient(135deg, #000 0 1.5px, #fff 1.5px 3.5px); outline: 1px solid #000; outline-offset: -1px; }
 .sello .barra-conf i.sin_dato { background: #fff; outline: 1px solid var(--gris-claro); outline-offset: -1px; }
-.sello .barra-conf i.no_consultable { background: #fff; outline: 1px dashed var(--c-gd); outline-offset: -1px; }
+
 table.fuentes { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin-top: 0.6rem; }
 table.fuentes th { font-weight: 400; font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gris-oscuro); text-align: left; padding: 0.4rem 0.7rem 0.3rem 0; border-bottom: 1px solid var(--tinta); }
 table.fuentes td { padding: 0.5rem 0.7rem 0.45rem 0; border-bottom: 1px solid var(--linea); vertical-align: top; }
@@ -318,8 +329,6 @@ table.rk td.val .delta { font-size: 0.78rem; }
 .semanas { display: grid; grid-template-columns: repeat(50, 1fr); gap: 1px; align-items: end; height: 46px; border-bottom: 1px solid var(--tinta); margin-top: 0.7rem; }
 .semanas i { background: var(--c-lib); display: block; }
 .semanas i.cero { background: transparent; height: 0 !important; }
-.estrellas { display: inline-grid; grid-template-columns: repeat(5, 10px); gap: 2px; align-items: end; height: 24px; vertical-align: bottom; }
-.estrellas i { background: var(--c-gd); display: block; }
 table.lst .d, table.lst th.d { text-align: right; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
 table.lst.redes td { padding-right: 0; }
 table.lst tr.total td, table.plana tr.total td { font-weight: 700; border-top: 1px solid var(--tinta); border-bottom: 1px solid var(--tinta); }
