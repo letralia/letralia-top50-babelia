@@ -675,26 +675,79 @@
     main.innerHTML = h;
   }
 
-  /* ---------- acerca de ---------- */
+  /* ---------- acerca de ----------  misma estructura que «Acerca de» de Letralia TOP10 */
   function acerca() {
-    main.innerHTML = '<p class="vers">Acerca de</p><h1>Un ensayo de Letralia sobre una lista de la crítica</h1>' +
-      '<div class="dos-col" style="margin-top:1.4rem"><div>' +
-      "<p>Letralia <b class=\"top50\">TOP50</b> <i>Babelia</i> es un ensayo del proyecto LETRAL-IA. Aplica a una lista de prensa cultural el método cultumétrico que el proyecto usa en <a href=\"https://letralia.github.io/letralia-top10/es/index.html\" target=\"_blank\" rel=\"noopener\">Letralia TOP10</a>: medir la atención que recibe cada obra en varias plataformas y decir siempre de dónde sale cada dato.</p>" +
-      "<p>La diferencia está en el objeto. Letralia TOP10 parte de un corpus de 252.854 obras de ficción editadas en España entre 2001 y 2025 y enseña las que están en el 10 % superior. Aquí el corpus son 50 libros de 2026 que un jurado de críticos ya ha elegido, de ficción y de no ficción, y la pregunta es si el orden de los críticos se parece al que sale de los datos.</p>" +
-      "<h2>Marco y datos</h2><p>El marco teórico, los indicadores y el índice sintético proceden de estas publicaciones:</p><ul class=\"plano\">" +
-      '<li>Gallego Cuiñas, A., Torres-Salinas, D. y Arroyo-Machado, W. (2027). <i>Cultumetría crítica. Teoría y técnica en la era del dato</i>. De Gruyter. <a href="https://doi.org/10.1515/9783112226995" target="_blank" rel="noopener">https://doi.org/10.1515/9783112226995</a></li>' +
-      '<li>Torres-Salinas, D. y Gallego Cuiñas, A. (2026). <i>Atlas cultumétrico de la ficción editada en España, 2001-2025</i> [informe técnico de resultados]. Proyecto LETRAL-IA. Granada. Zenodo. <a href="https://doi.org/10.5281/zenodo.25002350" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.25002350</a></li>' +
-      "<li>Torres-Salinas, D., Moreno-Torres, J. G., Delgado-López-Cózar, E. y Herrera, F. (2011). A methodology for Institution-Field ranking based on a bidimensional analysis: the IFQ²A index. <i>Scientometrics</i>, 88(3), 771-786. <a href=\"https://doi.org/10.1007/s11192-011-0418-6\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1007/s11192-011-0418-6</a></li>" +
-      '<li>Torres-Salinas, D., Arroyo-Machado, W. y Gallego Cuiñas, A. (2026). <i>LETRAL-IA Knowledge Graph: construcción y descripción de un grafo de conocimiento de la ficción editada en España, 2001-2025</i> [informe técnico]. Versión 1.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.24389467" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24389467</a></li>' +
-      '<li>Torres-Salinas, D., Arroyo-Machado, W. y Gallego Cuiñas, A. (2026). <i>LETRAL-IA Dataset: corpus bibliográfico y de recepción de ficción editada en España</i> [Dataset]. (Version 1). Zenodo. <a href="https://doi.org/10.5281/zenodo.24387853" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24387853</a></li></ul>' +
-      "<p>Los datos de esta web no forman parte de esos depósitos: se recogieron el " + fecha(R.fecha_datos) + " en las fuentes que se detallan en <a href=\"metodo.html#fuentes\">Indicadores y fuentes</a>.</p>" +
-      "<h2>Autoría</h2><p>Daniel Torres-Salinas y Ana Gallego Cuiñas, Universidad de Granada. Proyecto de I+D+i LETRAL-IA «Tecnologías del escritor: producción, circulación y recepción de la cultura literaria en la era de la inteligencia artificial» (PID2023-152400OB-I00), financiado por MICIU/AEI/10.13039/501100011033 y por FEDER, UE.</p>" +
-      (PUB ? '<h2 id="citar">Cómo citar</h2><p class="cita">' + esc(PUB.cita) + "</p>" + (PUB.doiDatos ? '<p class="cita">' + esc(PUB.citaDatos) + "</p>" : "") : "") +
-      "<h2>Uso de inteligencia artificial</h2><p>La web se ha construido con un asistente de IA (Claude, de Anthropic), que escribió los programas de recogida, calculó los indicadores, adaptó el índice sintético, hizo la auditoría y montó la web. La IA hizo además la búsqueda de reseñas, otras listas y premios, redactó el juicio y el resumen de cada pieza, y repitió por separado la lectura del gráfico de la lista; esos datos van marcados en las fichas y no entran en el índice. Ninguna cifra de los indicadores procede de la IA: salen de las respuestas archivadas de cada fuente.</p>" +
-      '<p class="aviso-exp">Versión beta de una producción de investigación experimental, pendiente de revisión por el equipo. Puede contener errores de identificación y de lectura. Es un estudio independiente: no está vinculado a El País ni a Babelia ni cuenta con su aval.' + (PUB ? ' Contenido propio con licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>; los datos de terceros son de sus titulares.' : "") + "</p>" +
-      "</div><aside><div class=\"bloque\"><h3>Proyecto</h3><dl>" +
-      "<div><dt>Nombre</dt><dd>LETRAL-IA</dd></div><div><dt>Referencia</dt><dd>PID2023-152400OB-I00</dd></div><div><dt>Versión</dt><dd>0.2 (beta)</dd></div><div><dt>Datos</dt><dd>" + fecha(R.fecha_datos) + "</dd></div><div><dt>Lista de origen</dt><dd>Babelia, El País, 12 dic 2026</dd></div></dl></div>" +
-      '<div class="bloque"><h3>Enlaces</h3><dl>' + (PUB ? "<div><dt>" + enlace(PUB.repo, "Código en GitHub ↗") + "</dt><dd></dd></div>" : "") + '<div><dt><a href="https://letralia.github.io/letralia-top10/es/index.html" target="_blank" rel="noopener">Letralia TOP10 ↗</a></dt><dd></dd></div><div><dt><a href="comparacion.html">Babelia frente a los datos</a></dt><dd></dd></div><div><dt><a href="metodo.html">Indicadores y fuentes</a></dt><dd></dd></div><div><dt><a href="index.html#ranking">Ranking</a></dt><dd></dd></div></dl></div></aside></div>';
+    var SECS = [["equipo", "Equipo de desarrollo"], ["proyecto", "En el marco del proyecto LETRAL-IA"], ["ia", "Declaración de uso de inteligencia artificial"], ["licencia", "Licencia"], ["citar", "Cómo citar"]];
+    function num(i) { return '<span class="ac-n">0' + (i + 1) + "</span>"; }
+    function sec(i, cuerpo) { return '<section class="ac-sec" id="ac-' + SECS[i][0] + '"><h2 class="ac-h">' + num(i) + SECS[i][1] + "</h2>" + cuerpo + "</section>"; }
+    function persona(ini, nombre, rol, cargos) {
+      return '<div class="ac-persona"><span class="ac-mono" aria-hidden="true">' + ini + '</span><div><p class="ac-nombre">' + nombre + '</p><p class="ac-rol">' + rol + '</p><ul class="ac-cargos">' + cargos.map(function (c) { return "<li>" + c + "</li>"; }).join("") + "</ul></div></div>";
+    }
+    function doi(d) { return enlace("https://doi.org/" + d, "https://doi.org/" + d); }
+    function cita(id, rotulo, texto) {
+      return '<p class="ac-cita-et">' + rotulo + '</p><div class="ac-cita"><p class="cita" id="' + id + '">' + esc(texto).replace(/https:\/\/doi\.org\/\S+/, function (u) { return enlace(u, u); }) + '</p><button type="button" class="boton" data-copiar="' + id + '">Copiar la cita</button></div>';
+    }
+    function lista(t, cl, xs) { return '<div class="ac-ia-c ' + cl + '"><h3>' + t + "</h3><ol>" + xs.map(function (x) { return "<li><span>" + x + "</span></li>"; }).join("") + "</ol></div>"; }
+    var CC = "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es";
+
+    var h = '<h1>Acerca de</h1><p class="entrada">Letralia <b class="top50">TOP50</b> <i>Babelia</i> toma los 50 mejores libros de 2026 según Babelia y mide la atención que ha recibido cada uno en librerías, listas de ventas, prensa, bibliotecas y otras fuentes. Compara después el orden de los críticos con el que sale de los datos. Es abierta, no pide registro y dice de dónde sale cada cifra.</p>' +
+      '<nav class="ac-indice" aria-label="Acerca de">' + SECS.map(function (s, i) { return '<a href="#ac-' + s[0] + '">' + num(i) + s[1] + "</a>"; }).join("") + "</nav>";
+
+    h += sec(0, '<div class="ac-personas">' +
+      persona("DT", "Daniel Torres-Salinas", "Profesor Titular del Departamento de Información y Comunicación de la Universidad de Granada", ["Director del grupo de investigación Evaluación de la Ciencia y la Comunicación Científica (EC3)"]) +
+      persona("AG", "Ana Gallego Cuiñas", "Catedrática del Departamento de Literatura Española de la Universidad de Granada", ["Directora del Instituto de Estudios Iberoamericanos y Culturas del Sur", "Directora del grupo de investigación LETRAL"]) + "</div>" +
+      '<p class="ac-nota aviso-exp">Letralia TOP50 Babelia es una versión beta de investigación, en desarrollo y corrección, y puede contener errores. Si detectas alguno, escribe a su equipo de desarrollo. Es un estudio independiente: no está vinculado a El País ni a Babelia ni cuenta con su aval.</p>');
+
+    h += sec(1, '<div class="ac-g"><div class="ac-txt">' +
+      "<p>Letralia TOP50 Babelia es uno de los resultados de LETRAL-IA, un proyecto de I+D+i de la Universidad de Granada que analiza y cartografía la cultura literaria en español del siglo XXI con herramientas teóricas, sociológicas y computacionales, del big data a la inteligencia artificial. Estudia cómo se producen y circulan las obras, cómo las reciben los lectores y cómo se construyen nuevas identidades de autora y de autor, para entender cómo la era digital ha transformado la figura del escritor y la circulación de la literatura.</p>" +
+      "<p>Aplica a una lista de prensa cultural el método de " + enlace("https://letralia.github.io/letralia-top10/es/index.html", "Letralia TOP10") + ", con otro objeto. TOP10 parte de 252.854 obras de ficción editadas en España entre 2001 y 2025 y enseña las que están en el 10 % superior. Aquí son 50 libros de 2026 que los críticos ya han elegido, de ficción y de no ficción, y la pregunta es si su orden se parece al que sale de los datos.</p>" +
+      '<a class="ac-web" href="https://letralia.eu" target="_blank" rel="noopener"><img src="assets/logo.png" alt=""><span><span class="gris">Web del proyecto</span><b>letralia.eu</b></span></a></div>' +
+      '<dl class="ac-ficha"><div><dt>Título</dt><dd>Tecnologías del escritor: producción, circulación y recepción de la cultura literaria en la era de la inteligencia artificial</dd></div><div><dt>Referencia</dt><dd>PID2023-152400OB-I00</dd></div><div><dt>Investigadores principales</dt><dd>Ana Gallego Cuiñas<br>Daniel Torres-Salinas</dd></div><div><dt>Equipo de investigación</dt><dd>Wenceslao Arroyo-Machado</dd></div><div><dt>Institución</dt><dd>Universidad de Granada</dd></div><div><dt>Financiación</dt><dd>MICIU/AEI/10.13039/501100011033 y FEDER, UE</dd></div></dl></div>' +
+      '<h3 class="ac-sub">Marco y datos</h3><p class="ac-intro">El marco teórico, los indicadores y el índice sintético proceden de estas publicaciones. Los datos de esta web son propios: se recogieron el ' + fecha(R.fecha_datos) + ' en las fuentes que se detallan en <a href="metodo.html#fuentes">Indicadores y fuentes</a>.</p><ul class="ac-refs">' +
+      "<li>Gallego Cuiñas, A., Torres-Salinas, D. y Arroyo-Machado, W. (2027). <i>Cultumetría crítica. Teoría y técnica en la era del dato</i>. De Gruyter. " + doi("10.1515/9783112226995") + "</li>" +
+      "<li>Torres-Salinas, D. y Gallego Cuiñas, A. (2026). <i>Atlas cultumétrico de la ficción editada en España, 2001-2025</i> [informe técnico de resultados]. Proyecto LETRAL-IA. Granada. Zenodo. " + doi("10.5281/zenodo.25002350") + "</li>" +
+      "<li>Torres-Salinas, D., Moreno-Torres, J. G., Delgado-López-Cózar, E. y Herrera, F. (2011). A methodology for Institution-Field ranking based on a bidimensional analysis: the IFQ²A index. <i>Scientometrics</i>, 88(3), 771-786. " + doi("10.1007/s11192-011-0418-6") + "</li>" +
+      "<li>Torres-Salinas, D., Arroyo-Machado, W. y Gallego Cuiñas, A. (2026). <i>LETRAL-IA Knowledge Graph: construcción y descripción de un grafo de conocimiento de la ficción editada en España, 2001-2025</i> [informe técnico]. Versión 1.0. Zenodo. " + doi("10.5281/zenodo.24389467") + "</li>" +
+      "<li>Torres-Salinas, D., Arroyo-Machado, W. y Gallego Cuiñas, A. (2026). <i>LETRAL-IA Dataset: corpus bibliográfico y de recepción de ficción editada en España</i> [Dataset]. (Version 1). Zenodo. " + doi("10.5281/zenodo.24387853") + "</li></ul>");
+
+    h += sec(2, '<p class="ac-intro">Letralia TOP50 Babelia se ha desarrollado con la asistencia de modelos de inteligencia artificial generativa de Anthropic (Claude), utilizados a través de la herramienta Claude Code en diciembre de 2026. Esto es lo que hicieron los modelos, lo que hicieron las personas y cómo se ha controlado el resultado.</p><div class="ac-ia3">' +
+      lista("Qué hizo la IA", "ac-ia-1", [
+        "Programar la recogida de los datos, el cálculo de los indicadores, la auditoría y la web, y redactar los textos.",
+        "Adaptar el IFQ²A-index a los libros y proponer las seis medidas del índice ICQ²A.",
+        "Leer el gráfico de la lista, en dos lecturas por separado.",
+        "Buscar reseñas, otras listas y premios, y redactar el juicio y el resumen de cada pieza."]) +
+      lista("Qué hicieron las personas", "ac-ia-2", [
+        "Concebir Letralia TOP50 Babelia: medir la lista con los criterios de la cultumetría crítica y preguntarse si coincide con los datos.",
+        "Aportar la lista y elegir el IFQ²A-index como punto de partida del índice sintético.",
+        "Dirigir el desarrollo: pedir más plataformas, una auditoría completa y la comparación entre los críticos y los datos.",
+        "Decidir su publicación. El equipo es el único responsable del contenido."]) +
+      lista("Garantías", "ac-ia-3", [
+        "Ninguna cifra de los indicadores procede de un modelo de lenguaje: se calculan con scripts a partir de las respuestas archivadas de cada fuente.",
+        "Lo que la IA localizó o redactó va marcado en las fichas y no entra en el índice.",
+        'Los datos pasan una auditoría, con sus diferencias anotadas, que se publica en <a href="metodo.html#auditoria">Indicadores y fuentes</a>.']) + "</div>");
+
+    h += sec(3, '<div class="ac-lic"><a class="ac-cc" href="' + CC + '" target="_blank" rel="noopener"><span>CC</span><b>BY-NC-ND 4.0</b></a>' +
+      '<ul class="ac-sellos"><li><span class="ac-sello">BY</span><b>Reconocimiento</b><span>Cita siempre la fuente</span></li><li><span class="ac-sello">NC</span><b>No comercial</b><span>Ningún uso con fines comerciales</span></li><li><span class="ac-sello">ND</span><b>Sin obras derivadas</b><span>Solo se comparte tal como está</span></li></ul></div>' +
+      '<p class="ac-intro">Los contenidos y los datos propios de Letralia TOP50 Babelia se publican con la licencia Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0 Internacional. Puedes consultarlos, descargarlos y compartirlos tal como están, siempre que cites la fuente. No está permitido usarlos con fines comerciales ni crear obras derivadas a partir de ellos: adaptarlos, transformarlos, combinarlos con otros datos o construir productos o servicios sobre ellos.</p>' +
+      '<p class="ac-sinlucro">Letralia TOP50 Babelia es un proyecto de investigación sin ánimo de lucro y sin ninguna intención comercial.</p>' +
+      '<p class="ac-nota">La lista de Babelia se cita como objeto de estudio. La lista, los datos de terceros y los logotipos son de sus titulares y no están cubiertos por esta licencia. ' + enlace(CC, "Texto de la licencia") + ".</p>");
+
+    h += sec(4, (PUB ? cita("cita-plataforma", "La plataforma", PUB.cita) + (PUB.doiDatos ? cita("cita-datos", "Los datos", PUB.citaDatos) : "") : '<p class="ac-intro">La cita y los DOI están en la web publicada: ' + enlace("https://letralia.github.io/letralia-top50-babelia/acerca.html#ac-citar", "letralia.github.io/letralia-top50-babelia") + ".</p>") +
+      '<p class="ac-nota">' + VER + ", diciembre de 2026. Datos del " + fecha(R.fecha_datos) + "." + (PUB ? " El código y los datos están también en " + enlace(PUB.repo, "GitHub") + "." : "") + "</p>");
+
+    h += '<section class="ac-inst"><h2>Instituciones</h2><div class="ac-logos"><a href="https://www.ugr.es" target="_blank" rel="noopener"><img class="lg-ugr" src="assets/logo_ugr.svg" alt="Universidad de Granada"></a><span><img class="lg-letral" src="assets/logo_proyecto_letral.png" alt="Proyecto Letral"></span><span><img class="lg-ec3" src="assets/logo_ec3.png" alt="EC3 investigación"></span></div></section>' +
+      '<section class="ac-inst ac-fin"><h2>Financiación</h2><p>Proyecto PID2023-152400OB-I00 financiado por:</p><img src="assets/logo_financiacion.svg" alt="Ministerio de Ciencia, Innovación y Universidades; Cofinanciado por la Unión Europea; Agencia Estatal de Investigación"></section>';
+    main.innerHTML = h;
+
+    main.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-copiar]");
+      if (!b) return;
+      var p = document.getElementById(b.getAttribute("data-copiar"));
+      function dicho(t) { b.textContent = t; setTimeout(function () { b.textContent = "Copiar la cita"; }, 1800); }
+      function aMano() { var s = getSelection(), r = document.createRange(); r.selectNodeContents(p); s.removeAllRanges(); s.addRange(r); dicho("Cita seleccionada"); }
+      if (navigator.clipboard) navigator.clipboard.writeText(p.textContent).then(function () { dicho("Copiada"); }, aMano); else aMano();
+    });
+    if (location.hash) { var d = document.getElementById(location.hash.slice(1)); if (d) d.scrollIntoView(); }
   }
 
   marco();
