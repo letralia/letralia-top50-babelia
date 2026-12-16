@@ -1,0 +1,53 @@
+{
+  "title": "Letralia TOP50 Babelia: los 50 mejores libros de 2026 según Babelia, medidos con indicadores cultumétricos",
+  "upload_type": "software",
+  "description": "<p>Código, datos y contenido de la web Letralia TOP50 Babelia (versión beta), que mide la atención recibida por los 50 mejores libros de 2026 según Babelia y la compara con el orden de los críticos mediante el índice sintético ICQ²A. Web: <a href=\"https://letralia.github.io/letralia-top50-babelia/\">https://letralia.github.io/letralia-top50-babelia/</a>.</p><p>Investigación independiente del proyecto LETRAL-IA. No está vinculada a El País ni a Babelia ni cuenta con su aval; la lista de Babelia se cita como objeto de estudio y sus derechos son de sus titulares.</p><p>Proyecto de I+D+i LETRAL-IA «Tecnologías del escritor: producción, circulación y recepción de la cultura literaria en la era de la inteligencia artificial» (PID2023-152400OB-I00), financiado por MICIU/AEI/10.13039/501100011033 y por FEDER, UE.</p>",
+  "version": "0.2",
+  "creators": [
+    {
+      "name": "Torres-Salinas, Daniel",
+      "affiliation": "Universidad de Granada",
+      "orcid": "0000-0001-8790-3314"
+    },
+    {
+      "name": "Gallego Cuiñas, Ana",
+      "affiliation": "Universidad de Granada",
+      "orcid": "0000-0002-7270-1135"
+    }
+  ],
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "language": "spa",
+  "keywords": [
+    "cultumetría",
+    "libros",
+    "Babelia",
+    "indicadores",
+    "índice sintético",
+    "bibliotecas",
+    "lectura",
+    "España"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25002350",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s11192-011-0418-6",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/9783112226995",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25280529",
+      "relation": "requires",
+      "scheme": "doi"
+    }
+  ]
+}
