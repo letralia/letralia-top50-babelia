@@ -1,6 +1,6 @@
 # Auditoría de los datos · Letralia TOP50 Babelia
 
-Datos del 2026-12-13. 42 comprobaciones: 27 correctas, 8 con diferencias y 7 informativas. En las comprobaciones con resultado, 7734 de 7752 casos cuadran.
+Datos del 2026-12-13. 41 comprobaciones: 27 correctas, 8 con diferencias y 6 informativas. En las comprobaciones con resultado, 7734 de 7752 casos cuadran.
 
 
 ## La lista
@@ -72,12 +72,6 @@ Datos del 2026-12-13. 42 comprobaciones: 27 correctas, 8 con diferencias y 7 inf
 | G3 | Reseñas cuya dirección web lleva fecha: coincide con la fecha anotada por la IA | 39 | 39 | correcto |
 | G4 | No hay una misma dirección anotada dos veces como reseña | 135 | 135 | correcto |
 
-## Goodreads
-
-| N.º | Comprobación | Casos | Cuadran | Resultado |
-| --- | --- | ---: | ---: | --- |
-| H1 | Fichas de Goodreads archivadas: el autor de la ficha es el del libro (regla de aceptación) Solo 7 libros: el sitio bloqueó la consulta automática tres veces y no se ha esquivado. | 7 | 7 | informativo |
-
 ## Índice y web
 
 | N.º | Comprobación | Casos | Cuadran | Resultado |
@@ -86,7 +80,7 @@ Datos del 2026-12-13. 42 comprobaciones: 27 correctas, 8 con diferencias y 7 inf
 | I2 | Puesto por el ICQ²A recalculado: igual al publicado (se admite un puesto de diferencia por el redondeo a cuatro decimales del CSV) | 50 | 50 | correcto |
 | I3 | La diferencia con Babelia es el puesto en Babelia menos el puesto por el índice | 50 | 50 | correcto |
 | I4 | Las tres proporciones de cada libro están entre 0 y 1 y todos los libros tienen dato en las seis medidas | 50 | 50 | correcto |
-| I5 | Cada ficha lleva sus 15 fuentes en el control de confianza, todas con nivel asignado | 50 | 50 | correcto |
+| I5 | Cada ficha lleva sus 14 fuentes en el control de confianza, todas con nivel asignado | 50 | 50 | correcto |
 | I6 | Respuesta original archivada de Todostuslibros, Google Noticias y Open Library para cada libro | 150 | 150 | correcto |
 | I7 | Cifras de la portada recalculadas: piezas de prensa con titular (1728) y enlaces comprobados (155 de 164) | 2 | 2 | correcto |
 

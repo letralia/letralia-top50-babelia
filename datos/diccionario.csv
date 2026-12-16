@@ -31,7 +31,6 @@ libros.csv,publicas_redes_con_registro,Redes autonómicas (de 9) con registro de
 libros.csv,rebiun_centros,Centros universitarios y de investigación (REBIUN) con ejemplar.
 libros.csv,wikipedia_autor_vistas_es_2026,"Vistas del artículo del autor en Wikipedia en español, enero-noviembre de 2026."
 libros.csv,wikipedia_autor_vistas_todas_lenguas_2026,"Vistas del artículo del autor en todas las lenguas, enero-noviembre de 2026."
-libros.csv,gd_valoraciones,Valoraciones en Goodreads (GD) de la obra; solo 7 libros.
 libros.csv,ventas_mejor_puesto,Mejor puesto en las listas de El Cultural.
 libros.csv,top100_librerias_puesto,Puesto en los 100 más vendidos de Todostuslibros (semana del 30-11 al 07-12-2026).
 libros.csv,prensa_piezas_total_titular,"Todas las piezas con el libro o el autor en el titular, incluidas El País y las posteriores a la lista."
@@ -43,7 +42,7 @@ libros.csv,otras_listas,Apariciones localizadas en otras listas.
 libros.csv,premios_obra,Premios de la obra localizados.
 libros.csv,en_cabeza,"Medidas del índice en las que está entre los diez primeros (lib, pre, bib, ven, ref, tpr), separadas por «|»."
 libros.csv,autor_en_letralia_top10,1 si el autor tiene perfil en Letralia TOP10.
-libros.csv,fuentes_con_dato,Fuentes (de 15) con dato.
+libros.csv,fuentes_con_dato,Fuentes (de 14) con dato.
 libros.csv,fuentes_confianza_alta,Fuentes con confianza alta.
 ediciones.csv,puesto_babelia,Puesto del libro en la lista de Babelia (1 a 50).
 ediciones.csv,titulo,"Título del libro, como figura en la lista."
