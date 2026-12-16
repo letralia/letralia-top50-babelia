@@ -260,6 +260,14 @@ IA = """## Uso de inteligencia artificial / Use of AI
 La recogida, los programas, el cálculo, la auditoría y la web se han hecho con la asistencia de modelos de Anthropic (Claude) a través de Claude Code, en diciembre de 2026. La IA también localizó las reseñas, listas y premios y redactó su juicio y resumen (marcados como tales). Las cifras de los indicadores salen de las respuestas de cada fuente, no de un modelo de lenguaje. Los autores son los responsables del contenido.
 """
 
+# El README de Zenodo conserva el texto del registro publicado; el de GitHub sigue el de «Acerca de».
+IA_WEB = """## Uso de inteligencia artificial / Use of AI
+
+Letralia TOP50 Babelia es una idea del equipo, que aportó el marco (la cultumetría crítica y los criterios del proyecto LETRAL-IA), eligió como base del índice el IFQ²A-index, definió qué debía ofrecer la web, dirigió el desarrollo y decidió su publicación. El equipo es el único responsable del contenido.
+
+Se ha desarrollado con la asistencia de modelos de Anthropic (Claude), a través de Claude Code, en diciembre de 2026: programaron la recogida, los cálculos, la auditoría y la web, redactaron los textos, propusieron las seis medidas del índice y localizaron las reseñas, otras listas y premios, con el juicio y el resumen de cada reseña (marcados como tales). Las cifras de los indicadores salen de las respuestas de cada fuente, no de un modelo de lenguaje.
+"""
+
 
 def readme_github(doi_web, doi_datos, R):
     c = R["comparacion"]
@@ -310,7 +318,7 @@ No necesita compilación ni servidor. Los programas de `codigo/` necesitan las r
 %s""" % (VERSION, ("%.2f" % c["rho"]).replace(".", ","), WEB_URL,
          ("- **DOI de la web / Website DOI**: https://doi.org/%s\n" % doi_web) if doi_web else "",
          ("- **Datos / Data**: https://doi.org/%s\n" % doi_datos) if doi_datos else "",
-         AVISO, AVISO_EN, FINANCIA, METODO, LIMITES, cita(doi_web), IA)
+         AVISO, AVISO_EN, FINANCIA, METODO, LIMITES, cita(doi_web), IA_WEB)
 
 
 def readme_zenodo(tablas, dicc, doi_datos, R):
