@@ -80,8 +80,11 @@
     var cab = document.createElement("header");
     cab.className = "cab";
     cab.innerHTML = '<a class="marca" href="index.html"><img src="assets/logo.png" alt=""><span>Letralia <b class="top50">TOP50</b> <i>Babelia</i></span></a>' +
-      "<nav>" + nav.map(function (n) { return '<a href="' + n[0] + '"' + (pagina === n[2] || (pagina === "ficha" && n[2] === "inicio") ? ' class="activo"' : "") + ">" + n[1] + "</a>"; }).join("") + "</nav>" +
-      '<a class="fuera" href="https://letralia.github.io/letralia-top10/es/index.html" target="_blank" rel="noopener">Letralia <b class="top50">TOP10</b> ↗</a>';
+      "<nav>" + nav.map(function (n) { return '<a href="' + n[0] + '"' + (pagina === n[2] || (pagina === "ficha" && n[2] === "inicio") ? ' class="activo"' : "") + ">" + n[1] + "</a>"; }).join("") + "</nav>";
+    var arriba = document.createElement("div");
+    arriba.className = "arriba";
+    arriba.innerHTML = '<a class="a-top10" href="https://letralia.github.io/letralia-top10/es/acerca.html" target="_blank" rel="noopener"><span class="a-nombre">Letralia <b class="top50">TOP10</b></span><span class="a-lema">La cima de la ficción editada en España, 2001-2025</span><span aria-hidden="true">↗</span></a>';
+    document.body.insertBefore(arriba, main);
     document.body.insertBefore(cab, main);
     var pie = document.createElement("footer");
     pie.className = "pie";
@@ -352,7 +355,7 @@
     if (b.resenas.length) {
       h += '<div class="resumen-critica"><span><b>' + b.resenas.length + "</b> " + plural(b.resenas.length, "pieza localizada", "piezas localizadas") + "</span>" +
         (cr.valoradas ? "<span><b>" + cr.valoradas + "</b> " + plural(cr.valoradas, "reseña con juicio", "reseñas con juicio") + ": " + [cr.positivas ? cr.positivas + " " + plural(cr.positivas, "positiva", "positivas") : "", cr.mixtas ? cr.mixtas + " " + plural(cr.mixtas, "mixta", "mixtas") : "", cr.negativas ? cr.negativas + " " + plural(cr.negativas, "negativa", "negativas") : ""].filter(Boolean).join(", ") + "</span>" : "<span>ninguna reseña con juicio crítico entre ellas</span>") + "</div>" +
-        '<table class="lst"><thead><tr><th>Medio</th><th>Pieza</th><th>Juicio</th><th>Resumen (redactado por IA)</th><th>Enlace</th></tr></thead><tbody>' +
+        '<table class="lst res"><thead><tr><th>Medio</th><th>Pieza</th><th>Juicio</th><th>Resumen (redactado por IA)</th><th>Enlace</th></tr></thead><tbody>' +
         b.resenas.map(function (x) {
           return '<tr><td class="md">' + enlace(x.url, esc(x.medio)) + "<br><small>" + [esc(x.autor_resena), fecha(x.fecha)].filter(Boolean).join(" · ") + "</small></td>" +
             '<td><span class="etq">' + esc(x.tipo) + "</span>" + (x.ambito === "internacional" ? ' <span class="etq">original</span>' : "") + (x.verificacion === "resultado_busqueda" ? '<br><small title="La pieza se vio en el buscador, sin abrir la página">vista en el buscador</small>' : "") + "</td>" +
@@ -710,17 +713,18 @@
       "<li>Torres-Salinas, D., Arroyo-Machado, W. y Gallego Cuiñas, A. (2026). <i>LETRAL-IA Knowledge Graph: construcción y descripción de un grafo de conocimiento de la ficción editada en España, 2001-2025</i> [informe técnico]. Versión 1.0. Zenodo. " + doi("10.5281/zenodo.24389467") + "</li>" +
       "<li>Torres-Salinas, D., Arroyo-Machado, W. y Gallego Cuiñas, A. (2026). <i>LETRAL-IA Dataset: corpus bibliográfico y de recepción de ficción editada en España</i> [Dataset]. (Version 1). Zenodo. " + doi("10.5281/zenodo.24387853") + "</li></ul>");
 
-    h += sec(2, '<p class="ac-intro">Letralia TOP50 Babelia se ha desarrollado con la asistencia de modelos de inteligencia artificial generativa de Anthropic (Claude), utilizados a través de la herramienta Claude Code en diciembre de 2026. Esto es lo que hicieron los modelos, lo que hicieron las personas y cómo se ha controlado el resultado.</p><div class="ac-ia3">' +
-      lista("Qué hizo la IA", "ac-ia-1", [
-        "Programar la recogida de los datos, el cálculo de los indicadores, la auditoría y la web, y redactar los textos.",
-        "Adaptar el IFQ²A-index a los libros y proponer las seis medidas del índice ICQ²A.",
-        "Leer el gráfico de la lista, en dos lecturas por separado.",
-        "Buscar reseñas, otras listas y premios, y redactar el juicio y el resumen de cada pieza."]) +
-      lista("Qué hicieron las personas", "ac-ia-2", [
-        "Concebir Letralia TOP50 Babelia: medir la lista con los criterios de la cultumetría crítica y preguntarse si coincide con los datos.",
-        "Aportar la lista y elegir el IFQ²A-index como punto de partida del índice sintético.",
-        "Dirigir el desarrollo: pedir más plataformas, una auditoría completa y la comparación entre los críticos y los datos.",
+    h += sec(2, '<p class="ac-intro">Letralia TOP50 Babelia es una idea del equipo, que aportó el marco y el método y dirigió el trabajo. Se ha desarrollado con la asistencia de modelos de inteligencia artificial generativa de Anthropic (Claude), utilizados a través de la herramienta Claude Code en diciembre de 2026.</p><div class="ac-ia3">' +
+      lista("Qué hicieron las personas", "ac-ia-1", [
+        "Concebir Letralia TOP50 Babelia: medir la lista de los críticos y preguntarse si coincide con lo que dicen los datos.",
+        "Aportar el marco: la cultumetría crítica, los indicadores y criterios del proyecto LETRAL-IA y el modelo de Letralia TOP10.",
+        "Elegir como base del índice el IFQ²A-index, del que es coautor Daniel Torres-Salinas.",
+        "Definir qué debía ofrecer: una ficha por libro, varias plataformas, un control de confianza de cada fuente y la comparación entre los críticos y los datos.",
+        "Dirigir el desarrollo: ampliar las fuentes, encargar una auditoría completa y pedir correcciones en la web.",
         "Decidir su publicación. El equipo es el único responsable del contenido."]) +
+      lista("En qué ayudó la IA", "ac-ia-2", [
+        "Programar la recogida de los datos, los cálculos, la auditoría y la web, y redactar los textos según las indicaciones del equipo.",
+        "Proponer las seis medidas con las que el índice se adapta a los libros.",
+        "Leer el gráfico de la lista; localizar reseñas, otras listas y premios, y redactar el juicio y el resumen de cada reseña."]) +
       lista("Garantías", "ac-ia-3", [
         "Ninguna cifra de los indicadores procede de un modelo de lenguaje: se calculan con scripts a partir de las respuestas archivadas de cada fuente.",
         "Lo que la IA localizó o redactó va marcado en las fichas y no entra en el índice.",
@@ -747,7 +751,7 @@
       function aMano() { var s = getSelection(), r = document.createRange(); r.selectNodeContents(p); s.removeAllRanges(); s.addRange(r); dicho("Cita seleccionada"); }
       if (navigator.clipboard) navigator.clipboard.writeText(p.textContent).then(function () { dicho("Copiada"); }, aMano); else aMano();
     });
-    if (location.hash) { var d = document.getElementById(location.hash.slice(1)); if (d) d.scrollIntoView(); }
+    if (location.hash) { var d = document.getElementById(location.hash.slice(1)); if (d) d.scrollIntoView({ behavior: "instant" }); }
   }
 
   marco();
